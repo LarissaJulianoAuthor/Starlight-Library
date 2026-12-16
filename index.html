@@ -1748,7 +1748,7 @@ const BOOKS = [
     say: ["Windy Walk, by Larissa Juliano.", "Windy Walk. By Larissa Juliano. A Pup Goes Places Reader.", "Words to know: walk, windy, whoosh, wagon. Sight words: go, in, is, it, look, me, my, the, too, up, we.", "We walk. It is windy! Pup's fact: Wind is moving air. You cannot see it, but you can feel it!", "Whoosh! Up go the leaves. Pup's fact: In fall, the wind helps old leaves float down from the trees.", "Whoosh! Up goes my kite!", "Look! A red wagon. Hop in!", "In we go! Me too, me too!", "What the Wind Can Move: leaves, kites, sailboats, windmills. The wind can push and spin! What have you seen the wind move? Pup's fact: A weather vane spins to show where the wind is coming from.", "Read along with Pup's letter poem, Pup's Windy Walk."],
     talk: 'What would you bring on a windy walk?' },
   { id: 'big-box', title: 'Big Box', shelf: 'pup', lvl: 'Emergent', color: '#8a3fb8', by: L,
-    images: ['blob/ddf07b6a2b5549758d8e80d2ddbc013c.jpg', 'blob/a7be801c4b5c909c12d76c0e8166fa0f.jpg', 'blob/61975b2f5f3d79c19fcbfdb96756c771.jpg', 'blob/364590745626c5fa8333de6c7d554bea.jpg', 'blob/86c6c86e897fb1d32e759803fa0957f3.jpg', 'blob/f940a2cbf6a195613c6e2b4e2833f1eb.jpg', 'blob/4a62e006868dae9ecec4f9bcd1e50204.jpg', 'blob/ba084f32566092005bdc5a9d4db19f04.jpg', 'blob/703e7e0a127bcfb9453459aa3e83456e.jpg', 'blob/e7f81e487ce11dd66ecbc491eed3c377.jpg'], draw: 'star', thumb: 'cat', poem: 'https://drive.google.com/file/d/1D5dV19zoA5UYyyPrGkNisG9T-qyZumae/view?usp=drivesdk', poemName: 'Pup Finds a Box',
+    images: ['blob/ddf07b6a2b5549758d8e80d2ddbc013c.jpg', 'blob/a7be801c4b5c909c12d76c0e8166fa0f.jpg', 'blob/6858a139d58be86dff30f3815add4ae0.jpg', 'blob/057ea69d5cf5840e42bf964c70ca3e92.jpg', 'blob/86c6c86e897fb1d32e759803fa0957f3.jpg', 'blob/f940a2cbf6a195613c6e2b4e2833f1eb.jpg', 'blob/4a62e006868dae9ecec4f9bcd1e50204.jpg', 'blob/ba084f32566092005bdc5a9d4db19f04.jpg', 'blob/703e7e0a127bcfb9453459aa3e83456e.jpg', 'blob/e7f81e487ce11dd66ecbc491eed3c377.jpg'], draw: 'star', thumb: 'cat', poem: 'https://drive.google.com/file/d/1D5dV19zoA5UYyyPrGkNisG9T-qyZumae/view?usp=drivesdk', poemName: 'Pup Finds a Box',
     say: ["Big Box, by Larissa Juliano.", "Big Box. By Larissa Juliano. A Pup Goes Places Reader.", "Words to know: box, fox, ox, six. Sight words: a, an, big, for, I, is, it, look, me, no.", "Look! A big box.", "Is it a fox? No! Pup's fact: A fox wraps its big, bushy tail around itself to stay warm.", "Is it an ox? No, no! Pup's fact: An ox is a big, strong cow or bull that can pull heavy carts.", "Is it six snacks? I wish!", "It is a box for me! I fit!", "Words That End With X: box, fox, ox, six. The letter x says ks at the end of a word. Can you find the x in each word? Pup's fact: Lots of words end with x, but only a few start with it!", "Read along with Pup's letter poem, Pup Finds a Box."],
     talk: 'If you had a big box, what would you make with it?' },
   { id: 'yellow-yarn', title: 'Yellow Yarn', shelf: 'pup', lvl: 'Emergent', color: '#8a3fb8', by: L,
@@ -4067,6 +4067,26 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
 .bs-cut{filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 4px 5px #0007)}
 
 /* Bookshop play: books hop off the shelf, the chalkboard talks, the treat cart, the Literacy News flag */
+/* The big seasonal tree: twinkling lights and word tags */
+.bs-stage .bs-orn{cursor:pointer;pointer-events:auto;outline:none}
+.bs-orn .og{animation:bsTwk 2.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+.bs-ff .og{animation:bsBlink 3.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes bsTwk{0%,100%{opacity:.2}50%{opacity:.85}}
+@keyframes bsBlink{0%,55%,100%{opacity:.12}70%,85%{opacity:.95}}
+.bs-orn .ob{transform-box:fill-box;transform-origin:50% 50%;transition:transform .25s cubic-bezier(.3,1.6,.5,1)}
+.bs-orn:hover .ob,.bs-orn:focus-visible .ob,.bs-orn.lit .ob{transform:scale(1.35)}
+.bs-orn:hover .og,.bs-orn:focus-visible .og,.bs-orn.lit .og{opacity:1;animation:none}
+.bs-lf .sw{transform-box:fill-box;transform-origin:50% 0;animation:bsSway 4.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+.bs-ff .sw{animation:bsBob 3.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes bsSway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes bsBob{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-5px)}}
+.bt-tw{animation:bsTwk 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+.bt-star{transform-box:fill-box;transform-origin:50% 50%;animation:bsStar 3.4s ease-in-out infinite}
+@keyframes bsStar{0%,100%{transform:scale(1);filter:none}50%{transform:scale(1.12);filter:drop-shadow(0 0 6px #ffd36b)}}
+.bs-otag{pointer-events:none}
+.bs-otag>g{opacity:0;transform:translateY(10px) scale(.55);transform-box:fill-box;transform-origin:50% 100%;transition:opacity .16s,transform .28s cubic-bezier(.3,1.6,.5,1)}
+.bs-otag.on>g{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.bs-orn .og,.bs-ff .og,.bt-tw,.bt-star,.bs-lf .sw,.bs-ff .sw{animation:none}.bs-otag>g{transition:opacity .16s}}
 .bs-stage .bs-hop,.bs-stage .bs-chalk,.bs-stage .bs-cart{cursor:pointer;pointer-events:auto}
 .bs-stage .bs-hop:focus,.bs-stage .bs-chalk:focus,.bs-stage .bs-cart:focus{outline:none}
 .bs-hop{transform-box:fill-box;transform-origin:50% 100%;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
@@ -4423,10 +4443,131 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
     if (season === 'fall') goods = [14, 40, 66].map((gx, i) => `<circle cx="${gx + 8}" cy="${80}" r="8" fill="${['#e0565b', '#f2b544', '#e0565b'][i]}"/><path d="M${gx + 8} 72v-4" stroke="#6b4426" stroke-width="2"/>`).join('') + pumpkin(108, 78, .42, '#f39a3d', '#d0711f') + pumpkin(134, 80, .36, '#b197fc', '#8a6ad8');
     return `<g transform="translate(${x} ${y})"><path d="M8 20v70M160 20v70" stroke="#8a5a34" stroke-width="6"/><path d="M-4 0h176l-8 20H4z" fill="${S[0]}"/><g transform="translate(0 4)">${stripes}</g>${goods}<rect x="0" y="88" width="168" height="44" rx="6" fill="#c98a55"/><path d="M6 100h156M6 112h156M6 124h156" stroke="#a86e3d" stroke-width="2"/><rect x="46" y="94" width="76" height="24" rx="5" fill="#fff6e6"/><text x="84" y="111" text-anchor="middle" font-family="Alegreya SC, Georgia, serif" font-size="15" fill="#8a3fb8">${S[2]}</text><circle cx="30" cy="140" r="14" fill="#4b3366"/><circle cx="30" cy="140" r="5" fill="#d9b98a"/><circle cx="140" cy="140" r="14" fill="#4b3366"/><circle cx="140" cy="140" r="5" fill="#d9b98a"/></g>`;
   };
-  const tree = (x, y, season) => {
-    if (season === 'winter') return `<g transform="translate(${x} ${y})"><rect x="-6" y="-10" width="12" height="40" fill="#6b4426"/><path d="M0-200l60 90H-60zM0-150l74 100H-74zM0-100l86 100H-86z" fill="#2f6b45"/><path d="M0-200l22 34q-22 8-44 0zM-60-110q30 10 60 4 30 6 60-4l-8 8q-52 10-104 0zM-74-50q37 12 74 4 37 8 74-4l-8 8q-66 10-132 0zM-86 0q43 10 86 4 43 6 86-4l-6 6q-80 10-160 0z" fill="#fbfdff"/>` + [[-30, -120], [24, -90], [-44, -40], [40, -30], [0, -60], [-10, -160], [16, -140]].map(([a, b], i) => `<circle cx="${a}" cy="${b}" r="3.4" fill="${['#ffd36b', '#f7a8bd', '#8fc3f2', '#ffe3a3'][i % 4]}"/>`).join('') + `<path d="${star(0, -206, 9, 4)}" fill="#ffd36b"/></g>`;
-    const crown = { spring: ['#f7c6d9', '#f3a7c4'], summer: ['#5fa152', '#4e8f45'], fall: ['#f08c3c', '#e0663e'] }[season];
-    return `<g transform="translate(${x} ${y})"><path d="M-8 30l4-120h8l4 120z" fill="#6b4426"/><path d="M0-60l-30-30M2-80l26-26" stroke="#6b4426" stroke-width="6" stroke-linecap="round"/>` + [[-40, -120, 48], [30, -130, 52], [0, -170, 52], [-56, -160, 36], [56, -170, 38], [0, -110, 44]].map(([a, b, r], i) => `<circle cx="${a}" cy="${b}" r="${r}" fill="${crown[i % 2]}"/>`).join('') + (season === 'spring' ? [[-40, -140], [20, -160], [44, -120], [-10, -190], [-60, -110]].map(([a, b]) => flower(a, b, '#fff', .8)).join('') : '') + (season === 'fall' ? [[-30, -100], [30, -110], [0, -150]].map(([a, b]) => `<circle cx="${a}" cy="${b}" r="5" fill="#f2b544"/>`).join('') : '') + `</g>`;
+  /* The big tree by the shop. It changes with the season (a Christmas tree in December, a snowy pine in
+     January and February, blossoms in spring, fireflies in summer, falling leaves in fall). Every light,
+     snowflake, blossom, firefly and leaf shows its word when a child taps it or hovers over it. */
+  const TX = 136, TY = 492, TS = 1.5;
+  const treeKind = season => {
+    let t = ''; try { t = (new URLSearchParams(location.search).get('tree') || '').toLowerCase(); } catch (e) {}
+    if (['christmas', 'pine', 'spring', 'summer', 'fall'].includes(t)) return t;
+    return season === 'winter' ? (new Date().getMonth() === 11 ? 'christmas' : 'pine') : season;
+  };
+  const TREE_WORDS = {
+    christmas: [['red', '#ff5a5f'], ['blue', '#5aa9ff'], ['yellow', '#ffd93b'], ['purple', '#b98cff'], ['pink', '#ff8fc8'], ['orange', '#ff9f43'], ['white', '#ffffff'], ['green', '#4cd07d'], ['brown', '#d39a62'], ['black', '#1b1b22']],
+    pine: ['snow', 'sled', 'cold', 'ice', 'hat', 'scarf', 'mittens', 'boots', 'cocoa', 'snowman'],
+    spring: ['rain', 'bud', 'nest', 'bird', 'egg', 'frog', 'grow', 'worm', 'kite', 'puddle'],
+    summer: ['sun', 'swim', 'sand', 'shell', 'beach', 'bee', 'camp', 'picnic', 'firefly', 'lemonade'],
+    fall: ['leaf', 'apple', 'acorn', 'pumpkin', 'rake', 'owl', 'corn', 'hay', 'squirrel', 'sweater']
+  };
+  const PINE_SPOTS = [[-14, -222], [24, -196], [-30, -170], [14, -150], [52, -128], [-52, -118], [-8, -82], [-62, -62], [-34, -28], [6, -46]];
+  const CROWN_SPOTS = [[-66, -170], [-32, -206], [0, -246], [36, -212], [70, -178], [-6, -160], [36, -148], [-52, -234], [54, -238], [-80, -136]];
+  const TAG_STYLE = { pine: ['#bfe3ff', '#eaf6ff', 'Snowflake word'], spring: ['#ffb3cf', '#ffe3ee', 'Blossom word'], summer: ['#e9ff7a', '#f6ffc4', 'Firefly word'], fall: ['#ffb35c', '#ffe1bd', 'Leaf word'] };
+  const treeItems = kind => (kind === 'christmas' || kind === 'pine' ? PINE_SPOTS : CROWN_SPOTS).map(([lx, ly], i) => {
+    const w = TREE_WORDS[kind][i];
+    return Array.isArray(w) ? { lx, ly, word: w[0], color: w[1] } : { lx, ly, word: w, color: null };
+  });
+  const tier = (ay, by, hw) => `M0 ${ay}L${hw} ${by}Q${(hw / 2).toFixed(1)} ${by + 9} 0 ${by + 5}Q${(-hw / 2).toFixed(1)} ${by + 9} ${-hw} ${by}Z`;
+  const tierSnow = (ay, by, hw, heavy) => `<path d="M${-hw} ${by}q${hw / 2} 10 ${hw} 5 ${hw / 2} 5 ${hw} -5l-6 6q${-(hw - 6)} 11 ${-(2 * hw - 12)} 0z" fill="#fbfdff"/>`
+    + `<path d="M0 ${ay}l${(hw * .34).toFixed(1)} ${((by - ay) * .34).toFixed(1)}q${(-hw * .34).toFixed(1)} 9 ${(-hw * .68).toFixed(1)} 0z" fill="#fbfdff"/>`
+    + (heavy ? `<ellipse cx="${(-hw * .45).toFixed(1)}" cy="${(by - (by - ay) * .3).toFixed(1)}" rx="${(hw * .22).toFixed(1)}" ry="5" fill="#fbfdff"/><ellipse cx="${(hw * .4).toFixed(1)}" cy="${(by - (by - ay) * .42).toFixed(1)}" rx="${(hw * .18).toFixed(1)}" ry="4.5" fill="#fbfdff"/>` : '');
+  const TIERS = [[-262, -170, 48], [-218, -114, 62], [-166, -58, 78], [-112, 0, 92]];
+  const CROWN = [[-43, -150, 52], [43, -156, 54], [0, -198, 58], [-59, -194, 36], [61, -200, 38], [0, -134, 48], [-25, -236, 36], [26, -240, 36], [-69, -150, 28], [71, -154, 28]];
+  const CROWN_C = { spring: ['#f3a7c4', '#f7c6d9', '#fbd9e6'], summer: ['#4e8f45', '#5fa152', '#6db35f'], fall: ['#e0663e', '#f08c3c', '#f2a03d'] };
+  const itemArt = (kind, it, i) => {
+    if (kind === 'christmas') {
+      const c = it.color, dark = it.word === 'black';
+      return `<circle class="og" r="15" fill="${dark ? '#c9d2e6' : c}" opacity=".35" filter="url(#bsGlowSoft)"/><path d="M0-13v-5" stroke="#d9b45a" stroke-width="1.6"/><rect x="-3.4" y="-13.6" width="6.8" height="4.8" rx="1.2" fill="#e6c26a"/><circle r="9.6" fill="${c}" stroke="${dark ? '#e8ecf6' : '#0003'}" stroke-width="${dark ? 1.6 : 1}"/><ellipse cx="-3.2" cy="-3.4" rx="2.9" ry="2.2" fill="#fff" opacity="${dark ? .5 : .6}"/>`;
+    }
+    if (kind === 'pine') return `<circle class="og" r="15" fill="#bfe3ff" opacity=".3" filter="url(#bsGlowSoft)"/><g stroke="#f2f9ff" stroke-width="2.4" stroke-linecap="round">` + [0, 60, 120].map(a => `<g transform="rotate(${a})"><path d="M0-12V12M-4-8l4 3 4-3M-4 8l4-3 4 3"/></g>`).join('') + `</g><circle r="2.6" fill="#bfe3ff"/>`;
+    if (kind === 'spring') return `<circle class="og" r="15" fill="#fff0f6" opacity=".3" filter="url(#bsGlowSoft)"/>` + flower(0, 0, ['#ffffff', '#ffd1e3', '#ffb3cf'][i % 3], 1.25);
+    if (kind === 'summer') return `<circle class="og" r="14" fill="#e9ff7a" opacity=".35" filter="url(#bsGlowSoft)"/><ellipse cx="-4.5" cy="-4" rx="5" ry="3" fill="#fff" opacity=".65" transform="rotate(-30 -4.5 -4)"/><ellipse cx="4.5" cy="-4" rx="5" ry="3" fill="#fff" opacity=".65" transform="rotate(30 4.5 -4)"/><ellipse cy="-1" rx="3.4" ry="5" fill="#4a3b2a"/><circle cy="5.5" r="4.6" fill="#f5ff8a"/>`;
+    return `<circle class="og" r="14" fill="#ffc26b" opacity=".28" filter="url(#bsGlowSoft)"/><g transform="scale(1.2) rotate(${(i * 37) % 50 - 25})"><path d="M0 5V13" stroke="#8a4a22" stroke-width="1.6" stroke-linecap="round"/><path d="M0-12L2.6-5.6 6.4-8 5.4-2.4 11-3.4 7.6 1 10 3.4 3.4 3.6 4.4 8.6 0 5.6-4.4 8.6-3.4 3.6-10 3.4-7.6 1-11-3.4-5.4-2.4-6.4-8-2.6-5.6Z" fill="${['#f2b544', '#e0663e', '#c94a3a', '#f08c3c'][i % 4]}" stroke="#0003" stroke-width=".7" stroke-linejoin="round"/><path d="M0 5V-7M0 1L-5-2M0 1L5-2" stroke="#0002" stroke-width=".9" fill="none"/></g>`;
+  };
+  const tree = (season, live) => {
+    const kind = treeKind(season), items = treeItems(kind);
+    let h = `<g class="bs-tree" data-tree="${kind}" transform="translate(${TX} ${TY}) scale(${TS})"><defs><filter id="bsGlowSoft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.2"/></filter></defs>`;
+    if (kind === 'christmas' || kind === 'pine') {
+      const g = kind === 'christmas' ? ['#2f6b45', '#285c3c'] : ['#2b5e52', '#244f45'];
+      h += `<rect x="-8" y="-12" width="16" height="30" rx="2" fill="#6b4426"/>`;
+      h += TIERS.slice().reverse().map(([ay, by, hw]) => `<path d="${tier(ay, by, hw)}" fill="${g[0]}"/><path d="M0 ${ay}L${hw} ${by}Q${(hw / 2).toFixed(1)} ${by + 9} 0 ${by + 5}Z" fill="${g[1]}" opacity=".55"/>`).join('');
+      h += TIERS.slice().reverse().map(([ay, by, hw]) => tierSnow(ay, by, hw, kind === 'pine')).join('');
+      if (kind === 'christmas') {
+        h += [[-46, -150, 46, -142], [-66, -96, 62, -86], [-84, -40, 80, -28]].map(([x1, y1, x2, y2]) => `<path d="M${x1} ${y1}Q${(x1 + x2) / 2} ${Math.max(y1, y2) + 16} ${x2} ${y2}" stroke="#f2c96b" stroke-width="2.6" stroke-dasharray=".1 5.4" stroke-linecap="round" fill="none"/>`).join('');
+        h += [[-36, -236], [30, -214], [-46, -186], [40, -168], [-20, -134], [62, -104], [-74, -80], [30, -76], [-90, -14], [60, -16], [-50, -6], [10, -120]].map(([a, b], i) => `<circle class="bt-tw" style="--d:${(-(i * .37) % 1.8).toFixed(2)}s" cx="${a}" cy="${b}" r="2.6" fill="${['#ffe3a3', '#fff6dc', '#ffd36b'][i % 3]}"/>`).join('');
+        h += `<g class="bt-star"><circle cx="0" cy="-274" r="19" fill="#ffd36b" opacity=".45" filter="url(#bsGlowSoft)"/><path d="${star(0, -274, 15, 6.5)}" fill="#ffd36b" stroke="#f4a316" stroke-width="1.4"/></g>`;
+      } else {
+        h += [[-30, -232], [26, -200], [-50, -150], [44, -120], [-70, -70], [70, -40], [-20, -60]].map(([a, b], i) => `<circle class="bt-tw" style="--d:${(-(i * .5) % 1.8).toFixed(2)}s" cx="${a}" cy="${b}" r="1.8" fill="#eaf6ff"/>`).join('');
+      }
+    } else {
+      const c = CROWN_C[kind];
+      h += `<path d="M-13 18L-7-112h14L13 18z" fill="#6b4426"/><path d="M0-72l-36-34M2-92l32-30M-2-118l-18-26" stroke="#6b4426" stroke-width="7" stroke-linecap="round" fill="none"/>`;
+      h += CROWN.map(([a, b, r], i) => `<circle cx="${a}" cy="${b}" r="${r}" fill="${c[i % 3]}"/>`).join('');
+      h += CROWN.filter((_, i) => i % 2).map(([a, b, r]) => `<circle cx="${a - r * .25}" cy="${b - r * .3}" r="${(r * .45).toFixed(1)}" fill="#fff" opacity=".08"/>`).join('');
+      if (kind === 'spring') h += `<g transform="translate(-40 -104)"><path d="M-14 0q14 12 28 0" fill="#8a5a34"/><path d="M-15 0h30" stroke="#a8743f" stroke-width="3" stroke-linecap="round"/><ellipse cx="-5" cy="-2" rx="4" ry="5" fill="#9fd3f5"/><ellipse cx="4" cy="-3" rx="4" ry="5" fill="#bfe3ff"/></g>` + [[-120, -60], [96, -40], [-30, -10]].map(([a, b], i) => `<ellipse cx="${a}" cy="${b}" rx="3.6" ry="2.4" fill="#f7c6d9" transform="rotate(${i * 50} ${a} ${b})"/>`).join('');
+      if (kind === 'fall') h += [[-110, -60, 20], [100, -30, 140], [-40, 6, 80]].map(([a, b, r], i) => leaf(a, b, r, ['#f2b544', '#e0663e', '#f08c3c'][i])).join('');
+      if (kind === 'summer') h += [[-24, -176], [30, -190], [-60, -140], [60, -130]].map(([a, b]) => `<circle cx="${a}" cy="${b}" r="6" fill="#e0565b"/><path d="M${a} ${b - 6}v-3" stroke="#6b4426" stroke-width="1.6"/>`).join('');
+    }
+    h += items.map((it, i) => `<g class="bs-orn${kind === 'summer' ? ' bs-ff' : ''}${kind === 'fall' ? ' bs-lf' : ''}" data-i="${i}" transform="translate(${it.lx} ${it.ly})"${live ? ` role="button" tabindex="0" aria-label="${kind === 'christmas' ? it.word + ' light' : TAG_STYLE[kind][2] + ': ' + it.word}"` : ''} style="--d:${(-(i * .53) % 2.6).toFixed(2)}s"><circle r="23" fill="#000" fill-opacity="0"/><g class="sw"><g class="ob">${itemArt(kind, it, i)}</g></g></g>`).join('');
+    return h + `</g>`;
+  };
+  /* Little pictures for the season words (drawn in a 40 by 40 box around 0,0) */
+  const flake = (c, s = 1) => `<g transform="scale(${s})" stroke="${c}" stroke-width="2.6" stroke-linecap="round">` + [0, 60, 120].map(a => `<g transform="rotate(${a})"><path d="M0-13V13M-4.5-9l4.5 3.5 4.5-3.5M-4.5 9l4.5-3.5 4.5 3.5"/></g>`).join('') + `</g>`;
+  const drop = (x, y, s = 1) => `<path transform="translate(${x} ${y}) scale(${s})" d="M0-5c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z" fill="#5aa9ff"/>`;
+  let TREE_PICS = null;
+  const treePics = () => TREE_PICS || (TREE_PICS = {
+    snow: `<path d="M-17 15q4-9 11-7 4-7 11-3 6-4 12 4 1 6 0 6h-34z" fill="#fff" stroke="#b9cfe6" stroke-width="1.3"/>` + `<g transform="translate(-6 -8)">${flake('#5aa9ff', .55)}</g><g transform="translate(9 -12)">${flake('#8fc3f2', .4)}</g><g transform="translate(12 1)">${flake('#8fc3f2', .3)}</g>`,
+    sled: `<path d="M12-6q8-6 6-12" stroke="#8a5a34" stroke-width="1.6" fill="none" stroke-linecap="round"/><rect x="-15" y="-7" width="26" height="8" rx="2.5" fill="#e0565b"/><path d="M-15-4h26" stroke="#fff" stroke-opacity=".45" stroke-width="1.4"/><path d="M-11 1v6M6 1v6" stroke="#8a5a34" stroke-width="2.4"/><path d="M-17 8h27q7 0 7-7" stroke="#6b4426" stroke-width="2.8" fill="none" stroke-linecap="round"/>`,
+    cold: `<rect x="-6" y="-17" width="8" height="25" rx="4" fill="#fff" stroke="#8fa3bf" stroke-width="1.5"/><rect x="-3.4" y="-4" width="2.8" height="12" fill="#5aa9ff"/><circle cx="-2" cy="10" r="6.5" fill="#5aa9ff" stroke="#8fa3bf" stroke-width="1.5"/><path d="M5-12h3M5-6h3M5 0h3" stroke="#8fa3bf" stroke-width="1.4"/><g transform="translate(12 -10)">${flake('#5aa9ff', .38)}</g>`,
+    ice: `<rect x="-15" y="-5" width="17" height="17" rx="4" fill="#d6eeff" stroke="#7fb8e6" stroke-width="1.5" transform="rotate(-10 -6 3)"/><rect x="-2" y="-14" width="17" height="17" rx="4" fill="#e6f5ff" stroke="#7fb8e6" stroke-width="1.5" transform="rotate(12 6 -5)"/><path d="M1-9l5-3M-11 0l4-2" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>`,
+    hat: `<circle cx="0" cy="-14" r="5" fill="#f7a8bd"/><path d="M-14 7q0-19 14-19t14 19z" fill="#b197fc"/><path d="M-6-9v15M0-11v17M6-9v15" stroke="#8a6ad8" stroke-width="1.4"/><rect x="-16" y="4" width="32" height="9" rx="3.5" fill="#8a6ad8"/>`,
+    scarf: `<path d="M-15-9q15-6 30 0v8q-15-6-30 0z" fill="#e0565b"/><path d="M4-3l1 17h8l-2-17z" fill="#e0565b"/><path d="M-10-6.5v7M-4-8v7M2-8.5v7M8-8v7M5 4h7M5 9h7" stroke="#fff" stroke-width="1.8"/><path d="M5 14v4M8 14v4M11 14v4" stroke="#e0565b" stroke-width="1.4"/>`,
+    mittens: `<g transform="translate(-21 -20)"><path d="M11 30V15C11 9 15 5 20.5 5S30 9 30 15v4.5l2.8-2.6c1.9-1.7 4.7.6 3.2 2.8L30 28v2z" fill="#5aa9ff"/><rect x="9.5" y="28" width="22" height="7" rx="2.5" fill="#fff"/><path d="M15 13c1-3 3-5 5.5-5" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none" stroke-linecap="round"/></g>`,
+    boots: `<path d="M-11-13h11v17h8q7 0 7 6v3h-26z" fill="#8a5a34"/><rect x="-12" y="-16" width="13" height="6" rx="3" fill="#fff"/><rect x="-11" y="10" width="26" height="4" rx="1.5" fill="#5a3a22"/><path d="M-6-4h6M-6 0h6" stroke="#f2c96b" stroke-width="1.6"/>`,
+    cocoa: `<path d="M-8-12q-3-4 0-7M-2-12q-3-4 0-7M4-12q-3-4 0-7" stroke="#b9a7a3" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M9-4q8 0 7 7-1 5-7 5" stroke="#e0565b" stroke-width="3.2" fill="none"/><rect x="-13" y="-8" width="23" height="21" rx="4.5" fill="#e0565b"/><ellipse cx="-1.5" cy="-8" rx="11.5" ry="2.8" fill="#8a5a34"/><rect x="-7" y="-11" width="4" height="4" rx="1" fill="#fff"/><rect x="0" y="-10.5" width="4" height="4" rx="1" fill="#fff"/><path d="M-8 2h12" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>`,
+    snowman: `<circle cy="8" r="9.5" fill="#fff" stroke="#b9cfe6" stroke-width="1.3"/><circle cy="-6" r="7" fill="#fff" stroke="#b9cfe6" stroke-width="1.3"/><rect x="-7" y="-14" width="14" height="2.6" rx="1" fill="#3b2f3a"/><rect x="-4.5" y="-20" width="9" height="7" rx="1" fill="#3b2f3a"/><circle cx="-2.5" cy="-7.5" r="1.1" fill="#3b2f3a"/><circle cx="2.5" cy="-7.5" r="1.1" fill="#3b2f3a"/><path d="M0-5l6 1.4-6 1.4z" fill="#f39a3d"/><path d="M-7 0q7 3 14 0" stroke="#e0565b" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cy="6" r="1.2" fill="#3b2f3a"/><circle cy="11" r="1.2" fill="#3b2f3a"/>`,
+    rain: `<circle cx="-6" cy="-5" r="7" fill="#cdd7ea"/><circle cx="3" cy="-9" r="8.5" fill="#cdd7ea"/><circle cx="10" cy="-3" r="6" fill="#cdd7ea"/><rect x="-13" y="-5" width="29" height="8" rx="4" fill="#cdd7ea"/>` + drop(-7, 11) + drop(2, 13) + drop(11, 10),
+    bud: `<path d="M0 17V-2" stroke="#5fa152" stroke-width="2.6"/><path d="M0 8q-10-1-12-9 9 0 12 7zM0 12q10-1 12-9-9 0-12 7z" fill="#6db35f"/><path d="M0-17c-8 5-8 13 0 15 8-2 8-10 0-15z" fill="#f3a7c4"/><path d="M0-3c-3-3-3-9 0-13" stroke="#e88aa8" stroke-width="1.3" fill="none"/><path d="M-5-4q5 4 10 0l-2 3h-6z" fill="#5fa152"/>`,
+    nest: `<ellipse cx="-5" cy="-2" rx="5.5" ry="6.5" fill="#9fd3f5"/><ellipse cx="5" cy="-3" rx="5.5" ry="6.5" fill="#bfe3ff"/><path d="M-17 0q17 19 34 0z" fill="#a8743f"/><path d="M-17 0h34" stroke="#8a5a34" stroke-width="3.4" stroke-linecap="round"/><path d="M-12 5q12 6 24 0M-8 10q8 3 16 0" stroke="#8a5a34" stroke-width="1.3" fill="none"/>`,
+    bird: `<path d="M-11-1l-7-5 1 10z" fill="#5a8fd0"/><ellipse cx="0" cy="1" rx="12" ry="10" fill="#8fc3f2"/><path d="M-6 0q5 9 12 1z" fill="#5a8fd0"/><circle cx="5" cy="-3" r="1.8" fill="#3b2f3a"/><path d="M11-3l6 2-6 2z" fill="#f39a3d"/><path d="M-2 11v4M3 11v4" stroke="#f39a3d" stroke-width="1.6"/><circle cx="7" cy="2" r="2" fill="#f7a8bd" opacity=".7"/>`,
+    egg: `<ellipse cx="1" cy="4" rx="10" ry="12.5" fill="#0001"/><ellipse cy="2" rx="10" ry="13" fill="#fff6dc" stroke="#e6d3a8" stroke-width="1.4"/><circle cx="4" cy="-3" r="1.6" fill="#f2c96b"/><circle cx="-3" cy="6" r="1.3" fill="#f2c96b"/><circle cx="3" cy="9" r="1.1" fill="#f2c96b"/><path d="M-5-6q1-4 4-5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+    frog: `<ellipse cy="5" rx="15" ry="10" fill="#5fa152"/><circle cx="-7" cy="-5" r="6" fill="#5fa152"/><circle cx="7" cy="-5" r="6" fill="#5fa152"/><circle cx="-7" cy="-5" r="3.6" fill="#fff"/><circle cx="7" cy="-5" r="3.6" fill="#fff"/><circle cx="-6.4" cy="-5" r="1.9" fill="#222"/><circle cx="7.6" cy="-5" r="1.9" fill="#222"/><path d="M-7 6q7 5 14 0" stroke="#2f5a2a" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="-10" cy="5" r="2" fill="#f7a8bd" opacity=".7"/><circle cx="10" cy="5" r="2" fill="#f7a8bd" opacity=".7"/>`,
+    grow: `<path d="M0 2V-7" stroke="#5fa152" stroke-width="2.4"/><path d="M0-6q-10-1-12-10 9 0 12 8zM0-4q9 0 11-8-9-1-11 6z" fill="#6db35f"/><rect x="-12" y="1" width="24" height="5" rx="1.5" fill="#e08a3a"/><path d="M-10 6h20l-3 11h-14z" fill="#d0711f"/>`,
+    worm: `<path d="M-18 13h36" stroke="#a8743f" stroke-width="3" stroke-linecap="round"/><path d="M-14 9q4-12 9-3t9-1 7-8" stroke="#f3a7c4" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-8 3l2 2M-1 7l2-2M5 1l2 2" stroke="#e88aa8" stroke-width="1.2"/><circle cx="11" cy="-4" r="1.2" fill="#3b2f3a"/>`,
+    kite: `<path d="M3 9q-5 4 0 6t-1 6" stroke="#8a5a34" stroke-width="1.4" fill="none"/><path d="M-1 14l-3-2v4zM3 18l3-2v4z" fill="#e0565b"/><path d="M3-17l11 13-11 13-11-13z" fill="#f7a8bd"/><path d="M3-17l11 13h-11z" fill="#b197fc"/><path d="M3-17l-11 13h11z" fill="#ffd36b"/><path d="M3-17v26M-8-4h22" stroke="#fff" stroke-width="1.3"/>`,
+    puddle: `<path d="M-17 11q-1-6 6-7 5-5 12-2 9-1 13 5 1 6-8 6h-17q-6 0-6-2z" fill="#8fc3f2"/><ellipse cx="-1" cy="9" rx="7" ry="1.8" fill="#fff" opacity=".65"/><ellipse cx="7" cy="5" rx="3" ry="1" fill="#fff" opacity=".5"/>` + drop(-6, -10) + drop(6, -14, .85),
+    sun: `<g fill="#ffb84d">` + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path transform="rotate(${a})" d="M-3-12l3-6 3 6z"/>`).join('') + `</g><circle r="10" fill="#ffd36b"/><circle cx="-3.5" cy="-1.5" r="1.2" fill="#8a5a34"/><circle cx="3.5" cy="-1.5" r="1.2" fill="#8a5a34"/><path d="M-4 3q4 3 8 0" stroke="#8a5a34" stroke-width="1.4" fill="none" stroke-linecap="round"/>`,
+    swim: `<path d="M-18 12q4-3 9 0t9 0 9 0 9 0v6h-36z" fill="#5aa9ff"/><circle cy="-2" r="12" fill="none" stroke="#fff" stroke-width="7.5"/><circle cy="-2" r="12" fill="none" stroke="#e0565b" stroke-width="7.5" stroke-dasharray="9.42 9.42"/><circle cy="-2" r="15.8" fill="none" stroke="#0001" stroke-width="1"/>`,
+    sand: `<path d="M-18 17q18-11 36 0z" fill="#f2d18b"/><path d="M-12-6q0-10 10-10t10 10" stroke="#3b6fb0" stroke-width="1.8" fill="none"/><path d="M-13-6h22l-3 18h-16z" fill="#5aa9ff"/><rect x="-14" y="-8" width="24" height="4" rx="1.5" fill="#3b6fb0"/><path d="M12 10l4-18" stroke="#e0565b" stroke-width="2.4" stroke-linecap="round"/><path d="M14 2q-4 6 0 9 4-1 4-7z" fill="#e0565b"/>`,
+    shell: `<g transform="translate(-20 -20)"><path d="M20 35L6 14Q8 5 20 4Q32 5 34 14z" fill="#ffc2d4"/><path d="M20 35L10 9M20 35L15 5.5M20 35V4M20 35L25 5.5M20 35L30 9" stroke="#e88aa8" stroke-width="1.4" fill="none"/><path d="M14.5 33.5h11l-2 4h-7z" fill="#f4a6bf"/></g>`,
+    beach: `<path d="M-18 13q18-9 36 0v6h-36z" fill="#f2d18b"/><path d="M2-4L-2 15" stroke="#8a5a34" stroke-width="2.2" stroke-linecap="round"/><path d="M-13-2a15 12 0 0 1 30-4z" fill="#e0565b"/><path d="M2-16l-5 15h8zM2-16l11 11" fill="#fff" stroke="none"/><path d="M2-16q-6 4-5 15" stroke="#fff" stroke-width="3" fill="none"/><path d="M2-16q8 3 13 11" stroke="#fff" stroke-width="3" fill="none"/><circle cx="-11" cy="10" r="3" fill="#ffd36b"/>`,
+    bee: `<ellipse cx="-3" cy="-9" rx="6" ry="7" fill="#fff" opacity=".85" stroke="#cfe3f2"/><ellipse cx="5" cy="-9" rx="6" ry="7" fill="#fff" opacity=".85" stroke="#cfe3f2"/><ellipse cx="0" cy="3" rx="13" ry="9" fill="#ffd36b"/><path d="M-4-5v16M3-5v16" stroke="#3b2f3a" stroke-width="3.4"/><path d="M13 3l5 0" stroke="#3b2f3a" stroke-width="2" stroke-linecap="round"/><circle cx="-9" cy="1" r="1.4" fill="#3b2f3a"/><path d="M-12-5l-3-5M-9-6l-1-5" stroke="#3b2f3a" stroke-width="1.3" stroke-linecap="round"/>`,
+    camp: `<path d="M-18 15h36" stroke="#5fa152" stroke-width="3" stroke-linecap="round"/><path d="M-16 14L0-14 16 14z" fill="#f39a3d"/><path d="M0-14L-6 14h12z" fill="#b85e1f"/><path d="M0-14v-5l7 2.5-7 2.5" fill="#e0565b" stroke="#6b4426" stroke-width="1.2"/>`,
+    picnic: `<path d="M-9-3q9-15 18 0" stroke="#8a5a34" stroke-width="2.6" fill="none"/><path d="M-15-3h30l-4 17h-22z" fill="#c98a55"/><path d="M-13 3h26M-12 9h24M-6-3l-1 17M0-3v17M6-3l1 17" stroke="#a86e3d" stroke-width="1.2"/><path d="M-15-3h30l-3 5h-24z" fill="#e0565b"/><path d="M-11-3h4l-1 5h-4zM-3-3h4v5h-4zM5-3h4l1 5h-4z" fill="#fff"/>`,
+    firefly: `<circle cy="6" r="11" fill="#e9ff7a" opacity=".55"/><ellipse cx="-6" cy="-6" rx="6.5" ry="3.6" fill="#fff" opacity=".85" transform="rotate(-30 -6 -6)"/><ellipse cx="6" cy="-6" rx="6.5" ry="3.6" fill="#fff" opacity=".85" transform="rotate(30 6 -6)"/><ellipse cy="-2" rx="4.5" ry="7" fill="#4a3b2a"/><circle cy="-10" r="3.6" fill="#4a3b2a"/><path d="M-1.5-13l-3-4M1.5-13l3-4" stroke="#4a3b2a" stroke-width="1.2" stroke-linecap="round"/><circle cy="7" r="5.6" fill="#f5ff8a"/>`,
+    lemonade: `<path d="M5-13l6-7" stroke="#f7a8bd" stroke-width="2.4" stroke-linecap="round"/><path d="M-11-11h21l-3 27h-15z" fill="#fff27a" stroke="#d9c24a" stroke-width="1.3"/><path d="M-10-5h19" stroke="#fff" stroke-opacity=".6" stroke-width="1.6"/><rect x="-6" y="2" width="5" height="5" rx="1" fill="#fff" opacity=".7"/><circle cx="-11" cy="-11" r="6.5" fill="#ffd93b" stroke="#d9c24a" stroke-width="1.2"/><path d="M-11-11l0-5M-11-11l4.5 2.5M-11-11l-4.5 2.5M-11-11l4.5-2.5M-11-11l-4.5-2.5M-11-11v5" stroke="#fff" stroke-width=".9"/>`,
+    leaf: `<g transform="scale(1.4)"><path d="M0 5V13" stroke="#8a4a22" stroke-width="1.6" stroke-linecap="round"/><path d="M0-12L2.6-5.6 6.4-8 5.4-2.4 11-3.4 7.6 1 10 3.4 3.4 3.6 4.4 8.6 0 5.6-4.4 8.6-3.4 3.6-10 3.4-7.6 1-11-3.4-5.4-2.4-6.4-8-2.6-5.6Z" fill="#f08c3c" stroke="#c9642a" stroke-width=".7" stroke-linejoin="round"/><path d="M0 5V-7M0 1L-5-2M0 1L5-2" stroke="#c9642a" stroke-width=".9" fill="none"/></g>`,
+    apple: `<path d="M0-8c-6-5-15-2-14 7 1 9 7 13 11 11 2-1 4-1 6 0 4 2 10-2 11-11 1-9-8-12-14-7z" fill="#e0565b"/><path d="M0-8q1-6 4-8" stroke="#6b4426" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M3-12q7-6 11-1-6 4-11 1z" fill="#5fa152"/><path d="M-8-2q0-4 3-5" stroke="#fff" stroke-opacity=".55" stroke-width="2" fill="none" stroke-linecap="round"/>`,
+    acorn: `<path d="M-10-1h20v4c0 8-5 13-10 15-5-2-10-7-10-15z" fill="#d99a5b"/><path d="M-5 4c.3 5 2 8 4 10" stroke="#fff" stroke-opacity=".4" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M-12 1c0-7 5.5-11 12-11S12-6 12 1z" fill="#8a5a34"/><path d="M-8-4h16M-9 0h18" stroke="#6b4426" stroke-width="1.1"/><path d="M0-10v-6" stroke="#6b4426" stroke-width="2.6" stroke-linecap="round"/>`,
+    pumpkin: `<g transform="translate(0 3)">${pumpkin(0, 0, .72, '#f39a3d', '#d0711f')}</g>`,
+    rake: `<g transform="translate(-2 4) scale(.9)"><path d="M-14 16L6-6" stroke="#c98a55" stroke-width="3.4" stroke-linecap="round"/><path d="M5.8-10L5.3-20M7.4-9.8L10.8-19.2M8.7-9L15.4-16.4M9.6-7.7L18.7-11.9M10-6.2L20-6.7" stroke="#7d8591" stroke-width="2.2" stroke-linecap="round"/><path d="M5.6-13A8 8 0 0 1 13-6.4" stroke="#7d8591" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M6-6l2.4-3" stroke="#7d8591" stroke-width="3" stroke-linecap="round"/><g transform="translate(-6 11) scale(.5)">${leaf(0, 0, 20, '#f2b544')}</g><g transform="translate(9 12) scale(.45)">${leaf(0, 0, 110, '#e0663e')}</g></g>`,
+    owl: `<ellipse cy="2" rx="13" ry="15" fill="#a8743f"/><ellipse cy="7" rx="8" ry="9" fill="#f2d9b6"/><path d="M-12-10l3-8 5 6zM12-10l-3-8-5 6z" fill="#a8743f"/><circle cx="-5.5" cy="-5" r="5" fill="#fff"/><circle cx="5.5" cy="-5" r="5" fill="#fff"/><circle cx="-5" cy="-5" r="2.6" fill="#3b2f3a"/><circle cx="6" cy="-5" r="2.6" fill="#3b2f3a"/><path d="M-2-1l2 4 2-4z" fill="#f39a3d"/><path d="M-4 6l2 2 2-2 2 2 2-2M-4 11l2 2 2-2 2 2 2-2" stroke="#d9b98f" stroke-width="1.1" fill="none"/>`,
+    corn: `<path d="M-2 18q-12-8-8-22 4 10 8 16z" fill="#6db35f"/><path d="M2 18q12-8 8-22-4 10-8 16z" fill="#5fa152"/><ellipse cy="-3" rx="7.5" ry="15" fill="#ffd36b"/>` + [-12, -7, -2, 3, 8].map(y => [-3.6, 0, 3.6].map(x => `<circle cx="${x}" cy="${y}" r="1.5" fill="#f2b544"/>`).join('')).join(''),
+    hay: `<rect x="-17" y="-9" width="34" height="22" rx="6" fill="#e8c25a"/><path d="M-12-9v22M12-9v22" stroke="#c98a2e" stroke-width="2.6"/><path d="M-15-3h6M-5 1h8M6-4h7M-6 8h5M4 7h8M-14 6h4" stroke="#c9a03f" stroke-width="1.4" stroke-linecap="round"/><path d="M-15-9l-3-4M-6-9l-1-5M5-9l1-5M14-9l3-4" stroke="#e8c25a" stroke-width="1.6" stroke-linecap="round"/>`,
+    squirrel: `<path d="M3 13C-11 16-19 5-16-6c3-10 14-12 16-5 2 5-4 8-7 5-2-2 0-4 2-3" fill="#c47a3a"/><path d="M-12-2c1-5 5-8 9-7" stroke="#e0a066" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="6" cy="6" rx="7" ry="9" fill="#d68b4a"/><circle cx="9" cy="-6" r="6" fill="#d68b4a"/><path d="M7-11l1-6 4 4z" fill="#d68b4a"/><circle cx="11" cy="-7" r="1.3" fill="#3b2f3a"/><circle cx="14.6" cy="-5" r="1" fill="#3b2f3a"/><ellipse cx="8" cy="8" rx="3.5" ry="5" fill="#f2d9b6"/><ellipse cx="13" cy="5" rx="3" ry="3.6" fill="#a8743f"/><path d="M11 2.4h4.4" stroke="#6b4426" stroke-width="1.8" stroke-linecap="round"/>`,
+    sweater: `<path d="M-8-14h16l10 6-4 8-5-3v18h-18v-18l-5 3-4-8z" fill="#b197fc"/><path d="M-6-14q6 6 12 0" fill="#8a6ad8"/><path d="M-7 3h14M-7 8h14" stroke="#fff" stroke-width="1.8"/><path d="M-7 14h14" stroke="#8a6ad8" stroke-width="2.4"/><path d="M-17-1l4 2M17-1l-4 2" stroke="#8a6ad8" stroke-width="2"/>`
+  });
+  /* Word tags sit on top of everything else in the scene, so the chalkboard never covers them */
+  const treeTags = (season, live) => {
+    if (!live) return '';
+    const kind = treeKind(season);
+    return `<g class="bs-otags" aria-hidden="true">` + treeItems(kind).map((it, i) => {
+      const pic = kind !== 'christmas' && treePics()[it.word], tw = it.word.length * 16.5, H = pic ? 56 : 46, w = pic ? 76 + tw : 34 + tw;
+      const X = TX + it.lx * TS, Y = TY + it.ly * TS - 26, L = Math.max(8, Math.min(1292 - w, X - w / 2)), cy = Y - H / 2;
+      const dark = it.word === 'black', fill = dark ? '#fff8e6' : '#0b1a3a', edge = kind === 'christmas' ? '#ffd98a' : TAG_STYLE[kind][0], ink = kind === 'christmas' ? (dark ? '#111111' : it.color) : TAG_STYLE[kind][1];
+      const art = pic ? `<circle cx="${(L + 29).toFixed(1)}" cy="${cy}" r="22" fill="#fff8e6"/><g transform="translate(${(L + 29).toFixed(1)} ${cy}) scale(.92)">${pic}</g>` : '';
+      const tx = pic ? L + 56 + (tw + 14) / 2 : L + w / 2;
+      return `<g class="bs-otag" data-i="${i}" data-x="${X.toFixed(1)}"><g><path d="M${(X - 9).toFixed(1)} ${Y - 1}L${X.toFixed(1)} ${Y + 10}L${(X + 9).toFixed(1)} ${Y - 1}Z" fill="${fill}" stroke="${edge}" stroke-width="2.5" stroke-linejoin="round"/><rect x="${L.toFixed(1)}" y="${Y - H}" width="${w.toFixed(1)}" height="${H}" rx="${H / 2}" fill="${fill}" stroke="${edge}" stroke-width="2.5"/><path d="M${(X - 7.5).toFixed(1)} ${Y - 1.5}h15" stroke="${fill}" stroke-width="3"/>${art}<text x="${tx.toFixed(1)}" y="${cy + 10}" text-anchor="middle" font-family="Andika, Poppins, sans-serif" font-size="29" font-weight="700" fill="${ink}">${it.word}</text></g></g>`;
+    }).join('') + `</g>`;
   };
   const bench = (x, y) => `<g transform="translate(${x} ${y})"><rect x="0" y="0" width="110" height="10" rx="3" fill="#b5754a"/><rect x="0" y="-26" width="110" height="9" rx="3" fill="#b5754a"/><rect x="0" y="-13" width="110" height="9" rx="3" fill="#b5754a"/><path d="M10 10v26M100 10v26" stroke="#3b2f3a" stroke-width="5"/><path d="M40 -4l26-6 4 6-26 6z" fill="#8a6ad8"/><path d="M42 -5l24-5" stroke="#fff" stroke-width="1.4"/></g>`;
   const chalk = (x, y, word) => `<g transform="translate(${x} ${y}) scale(1.22)"><path d="M0 0l10-72h44l10 72" stroke="#8a5a34" stroke-width="4.5" fill="none"/><rect x="5" y="-70" width="54" height="56" rx="3" fill="#2d3a36" stroke="#b5754a" stroke-width="4"/><text x="32" y="-56" text-anchor="middle" font-family="Poppins, sans-serif" font-size="6.6" font-weight="700" letter-spacing=".3" fill="#fff8e6">WORD OF</text><text x="32" y="-48" text-anchor="middle" font-family="Poppins, sans-serif" font-size="6.6" font-weight="700" letter-spacing=".3" fill="#fff8e6">THE WEEK</text><text x="32" y="-28" text-anchor="middle" font-family="Poppins, sans-serif" font-size="${word.length > 4 ? 12 : 14}" font-weight="700" fill="#f7a8bd">${word}</text><path d="M18-22q14 4 28 0" stroke="#ffd36b" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="${star(50, -60, 3.4, 1.5)}" fill="#ffd36b"/></g>`;
@@ -4485,7 +4626,7 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
     h += [0, -1300, 1300].map(d => SKY_STARS.filter(([x]) => !d || (x * 1.3 + d > -700 && x * 1.3 + d < 2000)).map(([x, y, r, o]) => `<circle cx="${(x * 1.3 + d).toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#fff6dc" opacity="${o.toFixed(2)}"/>`).join('')).join('');
     h += `<g class="bs-moon"${o.door ? ' role="button" tabindex="0" aria-label="The moon. Tap it to make it snow."' : ''}><circle cx="1146" cy="78" r="46" fill="#000" opacity="0"/><circle cx="1146" cy="78" r="30" fill="#fff3d6"/><circle cx="1160" cy="68" r="27" fill="#0d2a5c"/></g>` + shooting();
     h += `<rect x="-700" y="520" width="2700" height="80" fill="#2a3a60"/><rect x="-700" y="518" width="2700" height="6" fill="#3d5080"/>` + [-630, -450, -270, -90, 90, 270, 450, 630, 810, 990, 1170, 1350, 1530, 1710, 1890].map(x => `<path d="M${x} 526v74" stroke="#22314f" stroke-width="2"/>`).join('');
-    h += footsteps() + tree(78, 500, season);
+    h += footsteps() + tree(season, o.door);
     // street lamp, far right
     h += `<g transform="translate(345 0)"><circle cx="905" cy="270" r="90" fill="url(#bsLamp)"/><rect x="900" y="282" width="10" height="250" rx="3" fill="#1a2340"/><path d="M886 282h38l-6-34h-26z" fill="#1a2340"/><rect x="892" y="252" width="26" height="28" rx="3" fill="#ffe3a3"/><path d="M890 248h30l-15-14z" fill="#1a2340"/></g>`;
     h += `<g transform="translate(150 0)">`;
@@ -4548,6 +4689,7 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
     h += `<g class="bs-cart"${o.door ? ' role="button" tabindex="0" aria-label="The treat cart. Bring a sticker friend here for a treat."' : ''}><g transform="translate(978 350) scale(1.2)">` + cartBox(0, 0, season) + (season === 'winter' ? snow(-4, 172, -9, 5, 3) : '') + `</g></g>`;
     h += flag(980, 196, o.news);
     h += board(262, o.word || 'flourish');
+    h += treeTags(season, o.door);
     return `<svg class="bs-scene" viewBox="0 0 1300 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The Starlight Bookshop at night">${h}</svg>`;
   };
 })();
@@ -4775,18 +4917,18 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
 
   /* On a narrow screen the street is wider than the screen, so little arrows walk left and right */
   const panL = $('bs-panl'), panR = $('bs-panr'), bub = $('bs-bub');
-  let viewX = null, panAnim = 0, stopIdx = 0;
-  function stops() { const r = stage.getBoundingClientRect(), w = Math.min(2600, 600 * r.width / r.height); return { w, s: w > 1300 ? [650 - w / 2] : w >= 1040 ? [Math.max(0, Math.min(1300 - w, 675 - w / 2))] : [150, Math.max(150, 1205 - w)] }; }
+  let viewX = null, panAnim = 0, stopIdx = null;
+  function stops() { const r = stage.getBoundingClientRect(), w = Math.min(2600, 600 * r.width / r.height); if (w > 1300) return { w, s: [650 - w / 2], home: 0 }; if (w >= 1040) { const c = Math.max(0, Math.min(1300 - w, 675 - w / 2)); return c > 60 ? { w, s: [0, c], home: 1 } : { w, s: [0], home: 0 }; } return { w, s: [-6, 150, Math.max(150, 1205 - w)], home: 1 }; }
   function setView(x, w) { const svg = sceneSvg(); if (!svg) return; viewX = x; svg.setAttribute('viewBox', w >= 1299 && w <= 1301 ? '0 0 1300 600' : `${x.toFixed(1)} 0 ${w.toFixed(1)} 600`); placeAll(); }
   const arrows = s => { panL.hidden = stopIdx <= 0; panR.hidden = stopIdx >= s.length - 1; };
   function fit() {
     if (!sceneSvg()) return;
     const r = stage.getBoundingClientRect(); if (!r.width || !r.height) return;
-    const { w, s } = stops(); stopIdx = Math.min(stopIdx, s.length - 1);
+    const { w, s, home } = stops(); stopIdx = stopIdx == null ? home : Math.min(stopIdx, s.length - 1);
     cancelAnimationFrame(panAnim); setView(s[stopIdx], w); arrows(s);
   }
   function pan(dir) {
-    const { w, s } = stops(), to = Math.max(0, Math.min(s.length - 1, stopIdx + dir)); if (to === stopIdx) return;
+    const { w, s, home } = stops(); if (stopIdx == null) stopIdx = home; const to = Math.max(0, Math.min(s.length - 1, stopIdx + dir)); if (to === stopIdx) return;
     stopIdx = to; arrows(s); hideBub();
     const from = viewX == null ? s[to] : viewX, target = s[to], t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 560;
     cancelAnimationFrame(panAnim);
@@ -5423,6 +5565,39 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
     setTimeout(() => window.storyShelfRoom && window.storyShelfRoom('shop'), 80);
   });
   window.slStickerAward = award;
+})();
+</script>
+<script>
+/* Big tree words: hover with a mouse, or tap on a tablet or phone, and the word pops up */
+(() => {
+  const stage = document.getElementById('bs-stage'); if (!stage) return;
+  const tagFor = o => stage.querySelector(`.bs-otag[data-i="${o.dataset.i}"]`);
+  let timer = 0, lastType = '';
+  /* Size each tag to its word as it pops up, whatever font the device shows */
+  const fit = t => {
+    const r = t.querySelector('rect'), x = t.querySelector('text'), c = t.querySelector('circle'), g = c && c.nextElementSibling;
+    if (!r || !x || !x.getComputedTextLength) return;
+    const tw = x.getComputedTextLength(), X = +t.dataset.x, w = c ? 76 + tw : 34 + tw, L = Math.max(8, Math.min(1292 - w, X - w / 2));
+    if (!tw || isNaN(X)) return;
+    r.setAttribute('x', L.toFixed(1)); r.setAttribute('width', w.toFixed(1));
+    if (c) { c.setAttribute('cx', (L + 29).toFixed(1)); g.setAttribute('transform', `translate(${(L + 29).toFixed(1)} ${c.getAttribute('cy')}) scale(.92)`); x.setAttribute('x', (L + 56 + (tw + 14) / 2).toFixed(1)); }
+    else x.setAttribute('x', (L + w / 2).toFixed(1));
+  };
+  const show = (o, ms) => {
+    const t = tagFor(o); if (!t) return; fit(t);
+    stage.querySelectorAll('.bs-otag.on').forEach(x => { if (x !== t) x.classList.remove('on'); });
+    stage.querySelectorAll('.bs-orn.lit').forEach(x => { if (x !== o) x.classList.remove('lit'); });
+    t.classList.add('on'); o.classList.add('lit'); clearTimeout(timer);
+    if (ms) timer = setTimeout(() => { t.classList.remove('on'); o.classList.remove('lit'); }, ms);
+  };
+  const hide = o => { const t = tagFor(o); if (t) t.classList.remove('on'); o.classList.remove('lit'); };
+  stage.addEventListener('pointerdown', e => { lastType = e.pointerType; });
+  stage.addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const o = e.target.closest('.bs-orn'); if (o) show(o); });
+  stage.addEventListener('pointerout', e => { if (e.pointerType !== 'mouse') return; const o = e.target.closest('.bs-orn'); if (o && !o.contains(e.relatedTarget)) hide(o); });
+  stage.addEventListener('click', e => { const o = e.target.closest('.bs-orn'); if (o) show(o, lastType === 'mouse' ? 0 : 2800); });
+  stage.addEventListener('focusin', e => { const o = e.target.closest('.bs-orn'); if (o) show(o); });
+  stage.addEventListener('focusout', e => { const o = e.target.closest('.bs-orn'); if (o) hide(o); });
+  stage.addEventListener('keydown', e => { const o = e.target.closest('.bs-orn'); if (o && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); show(o, 2800); } });
 })();
 </script>
 <style id="calm-css">
