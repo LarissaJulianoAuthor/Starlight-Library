@@ -237,6 +237,81 @@ window.STARLIGHT.forEach(s => { const x = SL_EXTRA[s.id] || {}; s.theme = s.them
     <div class="row artrow"><a class="atile" href="#draw" data-room="draw"><span class="at-art"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#fffdf6"/><g fill="none" stroke="#1f2f4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 62c-38 0-62 30-62 62s26 52 62 52 62-20 62-52-24-62-62-62z"/><path d="M70 66c4-22 56-22 60 0"/><path d="M100 64v112"/><circle cx="72" cy="112" r="9"/><circle cx="128" cy="112" r="9"/><circle cx="76" cy="148" r="8"/><circle cx="124" cy="148" r="8"/><path d="M84 48c-6-12-14-16-22-16M116 48c6-12 14-16 22-16"/></g><g transform="rotate(38 160 52)"><rect x="150" y="10" width="18" height="70" rx="3" fill="#f4a316"/><rect x="150" y="10" width="18" height="10" rx="2" fill="#e88a9a"/><path d="M150 80l9 18 9-18z" fill="#f3dfae"/><path d="M156 92l3 6 3-6z" fill="#1f2f4f"/></g></svg></span><span class="at-band" style="background:#2f5d7a">Draw it</span></a><a class="atile" href="#thumb" data-room="thumb"><span class="at-art"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#fffdf6"/><g transform="rotate(-12 52 128)"><ellipse cx="52" cy="128" rx="24" ry="30" fill="#c98fd6"/><ellipse cx="52" cy="128" rx="18.7" ry="23.4" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="7 5"/><ellipse cx="52" cy="128" rx="13.4" ry="16.8" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="5 5"/><ellipse cx="52" cy="128" rx="8.2" ry="10.2" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="3 5"/></g><g transform="rotate(-4 88 112)"><ellipse cx="88" cy="112" rx="24" ry="30" fill="#7fb6e8"/><ellipse cx="88" cy="112" rx="18.7" ry="23.4" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="7 5"/><ellipse cx="88" cy="112" rx="13.4" ry="16.8" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="5 5"/><ellipse cx="88" cy="112" rx="8.2" ry="10.2" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="3 5"/></g><g transform="rotate(6 124 104)"><ellipse cx="124" cy="104" rx="24" ry="30" fill="#f2b84b"/><ellipse cx="124" cy="104" rx="18.7" ry="23.4" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="7 5"/><ellipse cx="124" cy="104" rx="13.4" ry="16.8" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="5 5"/><ellipse cx="124" cy="104" rx="8.2" ry="10.2" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="3 5"/></g><g transform="rotate(14 156 82)"><ellipse cx="156" cy="82" rx="26" ry="32" fill="#ef8fa0"/><ellipse cx="156" cy="82" rx="20.3" ry="25.0" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="7 5"/><ellipse cx="156" cy="82" rx="14.6" ry="17.9" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="5 5"/><ellipse cx="156" cy="82" rx="8.8" ry="10.9" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.2" stroke-dasharray="3 5"/></g><g fill="none" stroke="#1f2f4f" stroke-width="4" stroke-linecap="round"><path d="M44 156l-6 14M60 158l4 14M82 141l-4 14M96 141l4 14M118 133l-3 14M132 131l5 13"/><path d="M150 56c-4-12-10-18-18-20M166 54c4-12 10-18 18-20"/></g><circle cx="149" cy="78" r="4" fill="#1f2f4f"/><circle cx="166" cy="76" r="4" fill="#1f2f4f"/><path d="M150 92q8 7 17-1" fill="none" stroke="#1f2f4f" stroke-width="3.5" stroke-linecap="round"/></svg></span><span class="at-band" style="background:#6b5aa6">Thumbprint</span></a><a class="atile" href="#color" data-room="color"><span class="at-art"><img src="starlight/line-cinnamon-kindness.png" alt="" loading="lazy" style="object-position:50% 40%"></span><span class="at-band" style="background:#c95a6a">Color it</span></a><a class="atile" href="#print" data-room="print"><span class="at-art"><img src="print/thumbs/puppy-rainy-day-maze.jpg" alt="" loading="lazy" style="object-position:50% 45%"></span><span class="at-band" style="background:#5f8f63">Print and Play</span></a><a class="atile" href="#shop" data-room="shop"><span class="at-art"><span class="at-stk"><img src="stickers/frog.webp" alt="" style="left:6%;top:8%;width:40%;transform:rotate(-10deg)"><img src="stickers/girl.webp" alt="" style="right:6%;top:26%;width:40%;transform:rotate(8deg)"><img src="stickers/puppy.webp" alt="" style="left:24%;top:46%;width:46%;transform:rotate(-3deg)"></span></span><span class="at-band" style="background:#c7852c">Stickers</span></a></div>
     <div class="plank"><span class="plate"><span>Art Corner</span></span></div>
   </section>
+<style id="rooms-css">
+/* Starlight Rooms: little doors to every room, at the bottom of the shelves and inside each room */
+.slr{max-width:1100px;margin:clamp(34px,5vw,64px) auto 8px;padding:0 max(4vw,16px);text-align:center}
+.slr-h{margin:0;font:500 clamp(26px,3.6vw,38px)/1.1 "Alegreya SC",Georgia,serif;color:#fcf2e8;text-shadow:0 2px 8px #0009}
+.slr-sub{margin:6px 0 clamp(16px,2.4vw,24px);color:#e9dcc4;font:400 15.5px/1.4 "Poppins",sans-serif}
+.slr-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:clamp(14px,2.6vw,34px) clamp(12px,2.6vw,34px)}
+.slr-door{position:relative;flex:none;width:clamp(104px,15vw,158px);border:0;background:none;padding:0;margin:0;color:inherit;text-decoration:none;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;transition:transform .25s}
+.slr-art{position:relative;width:100%}
+.slr-art svg{display:block;width:100%;height:auto;filter:drop-shadow(0 10px 12px #000a)}
+.slr-art img{position:absolute;right:-16%;bottom:-3%;width:50%;height:auto;filter:drop-shadow(0 4px 5px #0009);transition:transform .25s;pointer-events:none}
+.slr-dr{transform-box:fill-box;transform-origin:0 50%;transition:transform .35s ease}
+.slr-door:hover .slr-dr,.slr-door:focus-visible .slr-dr{transform:scaleX(.8)}
+.slr-door:hover,.slr-door:focus-visible{transform:translateY(-4px)}
+.slr-door:hover .slr-art img,.slr-door:focus-visible .slr-art img{transform:rotate(-6deg) translateY(-4px)}
+.slr-door:focus-visible{outline:3px solid #ffd98a;outline-offset:6px;border-radius:12px}
+.slr-name{display:block;padding:2px;border-radius:3px;background:linear-gradient(#e9cf8f,#a07a35 55%,#d8b46a);box-shadow:0 2px 3px #0009;max-width:100%}
+.slr-name b{display:block;background:#f6ecd7;color:#3a2a20;font:800 12px/1.2 "Poppins",sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:5px 10px;border-radius:2px}
+.slr-name small{display:block;margin-top:2px;background:#f6ecd7;color:#6b5a48;font:500 11.5px/1.25 "Poppins",sans-serif;padding:0 10px 5px;border-radius:0 0 2px 2px}
+.slr-door.slr-soon{cursor:default}
+.slr-door.slr-soon .slr-art svg{filter:drop-shadow(0 10px 12px #000a) saturate(.75) brightness(.92)}
+.slr-door.slr-soon:hover,.slr-door.slr-soon:hover .slr-art img{transform:none}
+.slr-door.slr-soon:hover .slr-dr{transform:none}
+.slr-mini{max-width:920px;margin:clamp(28px,4vw,44px) auto clamp(26px,4vw,40px);padding:16px 14px 20px;background:#061832;border-radius:18px;box-shadow:inset 0 0 0 2px #c9a45c66,0 10px 24px #0007}
+.slr-mini .slr-h{font-size:clamp(20px,2.6vw,26px)}
+.slr-mini .slr-sub{margin-bottom:14px;font-size:14px}
+.slr-mini .slr-door{width:clamp(84px,11vw,118px)}
+.slr-mini .slr-name b{font-size:10.5px;padding:4px 7px}
+.slr-mini .slr-name small{display:none}
+@media (max-width:520px){.slr-door{width:26vw}.slr-mini .slr-door{width:24vw}.slr-name b{font-size:10.5px;padding:4px 6px}.slr-name small{font-size:10.5px;padding:0 6px 4px}}
+</style>
+<section class="slr" id="starlight-rooms" aria-labelledby="slr-h"><h2 class="slr-h" id="slr-h">Starlight Rooms</h2><p class="slr-sub">Pick a door and come on in.</p><div class="slr-row" id="slr-row"></div></section>
+<script>
+/* Starlight Rooms. Each door opens a room (room), scrolls to a shelf (shelf), or waits with a sign (soon).
+   To add a room later, copy one line. The same doors also sit at the bottom of the rooms listed in INSIDE. */
+(() => {
+  const DOORS = [
+    { k: 'nook', t: 'The Book Nook', s: 'Favorite read alouds', c: '#2f5d7a', img: 'stickers/pup.webp', room: 'nook' },
+    { k: 'shop', t: 'Starlight Bookshop', s: 'Stickers and surprises', c: '#8a3fb8', img: 'stickers/puppy.webp', room: 'shop' },
+    { k: 'starlight', t: 'Starlight Corner', s: 'Gracie Lou stories', c: '#3b2f7a', img: 'gracie-star.webp', room: 'starlight' },
+    { k: 'firefly', t: 'Firefly Forest', s: 'Paddy and friends', c: '#2f4a3a', img: 'stickers/paddy.webp', shelf: 'firefly' },
+    { k: 'kitchen', t: 'Starlight Kitchen', s: 'Opening soon', c: '#b5674a', img: 'stickers/nana.webp', soon: true }
+  ];
+  const INSIDE = { 'room-nook': 'nook', 'room-shop': 'shop', 'room-starlight': 'starlight', 'room-print': '' };
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const door = c => `<svg viewBox="0 0 120 150" aria-hidden="true"><path d="M8 150V58a52 52 0 0 1 104 0v92z" fill="#c9a45c"/><path d="M8 150V58a52 52 0 0 1 104 0v92z" fill="none" stroke="#8a6a32" stroke-width="2"/>`
+    + `<path d="M17 150V60a43 43 0 0 1 86 0v90z" fill="#ffe2a0"/><path d="M17 150V60a43 43 0 0 1 86 0v90z" fill="url(#slrGlow)" opacity=".9"/>`
+    + `<g class="slr-dr"><path d="M17 150V60a43 43 0 0 1 86 0v90z" fill="${c}"/><path d="M17 150V60a43 43 0 0 1 86 0v90z" fill="#000" opacity=".08"/>`
+    + `<path d="M44 66a16 16 0 0 1 32 0v14H44z" fill="#fff3c4"/><path d="M60 50v30M44 70h32" stroke="${c}" stroke-width="3"/>`
+    + `<rect x="30" y="92" width="26" height="40" rx="3" fill="none" stroke="#ffffff38" stroke-width="2.5"/><rect x="64" y="92" width="26" height="40" rx="3" fill="none" stroke="#ffffff38" stroke-width="2.5"/>`
+    + `<circle cx="90" cy="112" r="4.5" fill="#f2cf7a" stroke="#8a6a32" stroke-width="1.2"/></g><rect x="2" y="146" width="116" height="4" rx="2" fill="#6b4a2a"/></svg>`;
+  const html = (d, mini) => {
+    const inner = `<span class="slr-art">${door(d.c)}<img src="${esc(d.img)}" alt="" loading="lazy" decoding="async"></span><span class="slr-name"><b>${esc(d.t)}</b><small>${esc(d.s)}</small></span>`;
+    if (d.soon) return `<div class="slr-door slr-soon" role="img" aria-label="${esc(d.t)}, opening soon">${inner}</div>`;
+    if (d.room) return `<button type="button" class="slr-door" data-room="${esc(d.room)}" aria-label="Open ${esc(d.t)}">${inner}</button>`;
+    return `<button type="button" class="slr-door" data-shelf-go="${esc(d.shelf)}" aria-label="Go to the ${esc(d.t)} shelf">${inner}</button>`;
+  };
+  const defs = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="slrGlow" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#fff7d6"/><stop offset="1" stop-color="#f2b45a"/></radialGradient></defs></svg>`;
+  const row = document.getElementById('slr-row');
+  if (row) row.innerHTML = defs + DOORS.map(d => html(d)).join('');
+  const addInside = () => Object.keys(INSIDE).forEach(id => {
+    const el = document.getElementById(id); if (!el) return;
+    const nav = document.createElement('div'); nav.className = 'slr slr-mini'; nav.setAttribute('role', 'navigation'); nav.setAttribute('aria-label', 'More Starlight rooms');
+    nav.innerHTML = `<p class="slr-h">More Starlight Rooms</p><p class="slr-sub">Pick another door.</p><div class="slr-row">${DOORS.filter(d => d.k !== INSIDE[id]).map(d => html(d, true)).join('')}</div>`;
+    el.appendChild(nav);
+  });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addInside); else addInside();
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-shelf-go]'); if (!b) return;
+    const openBtn = document.querySelector('.room.open .roomclose'); if (openBtn) openBtn.click();
+    const go = () => { const sh = document.getElementById(b.dataset.shelfGo); if (sh) sh.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' }); };
+    setTimeout(go, openBtn ? 80 : 0);
+  });
+})();
+</script>
+
   <p class="soon" id="soon" hidden>More books for this stage are on the way. Tap <b>All books</b> to see the whole shelf.</p>
 </div>
 <button type="button" class="arttab" id="arttab" aria-expanded="false" aria-controls="artmini" aria-label="Art Corner"><svg class="atb-pal" viewBox="0 0 40 34" aria-hidden="true"><path d="M20 2C9 2 2 9 2 17s7 15 16 15c3 0 4-2 3-4-1-3 1-5 4-5h4c6 0 9-4 9-8C38 8 30 2 20 2z" fill="#fffaf0" stroke="#b08a4a" stroke-width="1.8"/><circle cx="11" cy="16" r="3.6" fill="#c95a6a"/><circle cx="15" cy="8.6" r="3.4" fill="#d9a441"/><circle cx="24" cy="7.6" r="3.4" fill="#5f8f63"/><circle cx="31" cy="13" r="3.4" fill="#2f5d7a"/><circle cx="12.5" cy="24.5" r="3.1" fill="#6b5aa6"/></svg><span class="atb-word" aria-hidden="true">Art Corner</span><svg class="atb-brush" viewBox="0 0 14 44" aria-hidden="true"><rect x="4.6" y="0" width="4.8" height="25" rx="2.4" fill="#8a5a34"/><rect x="4.6" y="2" width="1.6" height="21" rx=".8" fill="#fff" opacity=".25"/><rect x="3.6" y="24" width="6.8" height="7" rx="1.2" fill="#b9bccb"/><path d="M3.6 31h6.8c.6 5-1.4 9.6-3.4 12.6C5 40.6 3 36 3.6 31z" fill="#c95a6a"/><path d="M5.4 33c0 3 .6 5.6 1.6 8" stroke="#fff" stroke-opacity=".4" stroke-width="1" fill="none" stroke-linecap="round"/></svg><i class="atb-dot" aria-hidden="true"></i></button>
@@ -5991,6 +6066,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
 (() => {
   /* New in the library. Newest first. Each one opens a printable (href), a room (room) or a thumbprint creature (thumb). */
   const NEW = [
+    { t: 'Starlight Rooms doors', d: 'Hop from room to room. Find the little doors at the bottom of the library and inside every room.', img: 'stickers/pup.webp', scroll: 'starlight-rooms', go: 'Find the doors' },
     { t: 'The Book Nook is open', d: 'My favorite read alouds by authors I love, shelf by shelf. Tap a cover to meet the author.', img: 'blob/f5142c1861f8616a3a64b7e0284cbf33.jpg', room: 'nook', go: 'Step inside' },
     { t: 'Why I made Starlight Library', d: 'My reading story and the mission behind these shelves.', img: 'me/larissa-kids.jpg', room: 'about', go: 'Read it' },
     { t: 'Three new Ocean Animals readers', d: 'Whales, Seahorses and Sea Stars just swam onto the Ocean Animals shelf, each with a few of Pup\'s facts.', img: 'blob/33f6e99f75be81d57a0b4528c7565789.jpg', book: 'whales', go: 'Read Whales' },
@@ -6041,7 +6117,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
   box.querySelector('.nm-all').addEventListener('click', () => { close(false); if (window.storyShelfRoom) window.storyShelfRoom('print'); });
   box.querySelectorAll('[data-nroom]').forEach(b => b.addEventListener('click', () => { close(false); if (window.storyShelfRoom) window.storyShelfRoom(b.dataset.nroom); }));
   box.querySelectorAll('[data-new]').forEach(b => b.addEventListener('click', () => { const n = NEW[+b.dataset.new]; close(false);
-    if (n.book && window.shelfOpen) window.shelfOpen(n.book); else if (n.tool && window.slTools) window.slTools(n.tool); else if (n.thumb && window.storyShelfThumb) window.storyShelfThumb(n.thumb); else if (n.room && window.storyShelfRoom) window.storyShelfRoom(n.room); }));
+    if (n.book && window.shelfOpen) window.shelfOpen(n.book); else if (n.tool && window.slTools) window.slTools(n.tool); else if (n.thumb && window.storyShelfThumb) window.storyShelfThumb(n.thumb); else if (n.room && window.storyShelfRoom) window.storyShelfRoom(n.room); else if (n.scroll) { const el = document.getElementById(n.scroll); if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 320); } }));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('on')) { e.stopPropagation(); close(true); } }, true);
   if ('IntersectionObserver' in window) { const ft = document.querySelector('footer'); if (ft) new IntersectionObserver(es => tab.classList.toggle('tuck', es[0].isIntersecting && !box.classList.contains('on')), { threshold: 0.15 }).observe(ft); }
 })();
