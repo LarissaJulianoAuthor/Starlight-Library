@@ -143,6 +143,7 @@ window.STARLIGHT.forEach(s => { const x = SL_EXTRA[s.id] || {}; s.theme = s.them
     </div>
     <nav aria-label="More">
       <a href="#starlight" data-room="starlight">Starlight Stories and Poems</a>
+      <a href="#nook" data-room="nook">The Book Nook</a>
       <a href="#about" data-room="about">About Starlight Library</a>
       <a href="#larissa" data-room="larissa">About Larissa Juliano</a>
       <a href="#grownups" data-room="grownups">Teachers and Families</a>
@@ -152,7 +153,7 @@ window.STARLIGHT.forEach(s => { const x = SL_EXTRA[s.id] || {}; s.theme = s.them
   <div class="topshelf">
     <div class="ts-row">
       <span class="ts-books" aria-hidden="true"><i style="--h:34px;--w:11px;--c:#2f4a6b"></i><i style="--h:30px;--w:9px;--c:#6b5aa6"></i><i style="--h:36px;--w:12px;--c:#c95a6a"></i><i style="--h:28px;--w:8px;--c:#d9a441"></i><i style="--h:33px;--w:10px;--c:#2f5d7a"></i><i style="--h:31px;--w:11px;--c:#5f8f63"></i></span>
-      <nav class="ts-links" aria-label="Starlight Library"><a href="#larissa" data-room="larissa"><span>About Larissa</span></a><a href="#collab" data-room="collab"><span>Collaborations</span></a><a href="#bookshop" data-room="shop"><span>Starlight Bookshop</span></a></nav>
+      <nav class="ts-links" aria-label="Starlight Library"><a href="#larissa" data-room="larissa"><span>About Larissa</span></a><a href="#collab" data-room="collab"><span>Collaborations</span></a><a href="#nook" data-room="nook"><span>Book Nook</span></a><a href="#bookshop" data-room="shop"><span>Starlight Bookshop</span></a></nav>
       <span class="ts-books ts-r" aria-hidden="true"><i style="--h:31px;--w:11px;--c:#5f8f63"></i><i style="--h:33px;--w:10px;--c:#2f5d7a"></i><i style="--h:28px;--w:8px;--c:#d9a441"></i><i style="--h:36px;--w:12px;--c:#c95a6a"></i><i style="--h:30px;--w:9px;--c:#6b5aa6"></i><i style="--h:34px;--w:11px;--c:#2f4a6b"></i></span>
     </div>
     <div class="ts-plank"></div>
@@ -1456,8 +1457,9 @@ footer{background:linear-gradient(#0000004d,#0000004d),var(--edge) center/1400px
 </div>
 <footer>
   <span class="fbrand"><img class="fseal" src="starlight-sticker.webp" alt="" width="54" height="54"><span class="flogo">Starlight Library by Larissa Juliano</span></span>
-  <nav class="flinks" aria-label="More from Starlight Library"><a href="#starlight" data-room="starlight">Starlight Stories and Poems</a><a href="#about" data-room="about">About Starlight Library</a><a href="#larissa" data-room="larissa">About Larissa Juliano</a><a href="#grownups" data-room="grownups">Teachers and Families</a><a href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Larissa’s Books</a></nav>
+  <nav class="flinks" aria-label="More from Starlight Library"><a href="#starlight" data-room="starlight">Starlight Stories and Poems</a><a href="#nook" data-room="nook">The Book Nook</a><a href="#about" data-room="about">About Starlight Library</a><a href="#larissa" data-room="larissa">About Larissa Juliano</a><a href="#grownups" data-room="grownups">Teachers and Families</a><a href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Larissa’s Books</a></nav>
   <a href="https://larissajuliano.com">larissajuliano.com</a>
+  <p class="fcopy" style="flex-basis:100%;margin:6px 0 0;font-size:13px;font-weight:400;line-height:1.5;color:#cdbfa6">&copy; 2026 Larissa Juliano. All rights reserved. Starlight Library and all original stories and artwork on this site belong to Larissa Juliano. Book covers shown in the Book Nook belong to their publishers.</p>
 </footer>
 
 <style>
@@ -2308,7 +2310,7 @@ html.roomopen .artrail,html:has(.rd:not([hidden])) .artrail{display:none}
 
 <script>
 (() => {
-  const ROOMS = { draw: 'room-draw', thumb: 'room-thumb', color: 'room-color', grownups: 'room-grownups', starlight: 'room-starlight', about: 'room-about', larissa: 'room-larissa', print: 'room-print', shop: 'room-shop', collab: 'room-collab', tools: 'room-tools' };
+  const ROOMS = { draw: 'room-draw', thumb: 'room-thumb', color: 'room-color', grownups: 'room-grownups', starlight: 'room-starlight', about: 'room-about', larissa: 'room-larissa', print: 'room-print', shop: 'room-shop', collab: 'room-collab', tools: 'room-tools', nook: 'room-nook' };
   let back = null, openEl = null, prev = null;
   function openRoom(name) {
     const el = document.getElementById(ROOMS[name]); if (!el) return;
@@ -3698,6 +3700,59 @@ html:not(.draft) #room-collab .friends{display:none}
     <div class="card"><h3>Get in touch</h3><p>Reach Larissa at <a href="https://larissajuliano.com" target="_blank" rel="noopener">larissajuliano.com</a>.</p></div>
   </div>
 </div>
+<style id="nook-css">
+/* The Book Nook: Larissa's favorite read-alouds by other authors, on the same wooden shelves */
+.room.nookroom{background:radial-gradient(ellipse 70% 42% at 50% 8%,#ffcf8a30,#0000 70%),radial-gradient(ellipse 120% 90% at 50% 40%,#0000 55%,#000000a0),var(--back) center top/900px 100% repeat-x;background-color:#2a1a10}
+.nookroom .roombar>span{font:500 17px "Alegreya SC",Georgia,serif;color:#ffe9c4;letter-spacing:.02em}
+.nk-head{max-width:760px;margin:clamp(18px,3vw,34px) auto clamp(18px,3vw,30px);padding:clamp(18px,3vw,28px) clamp(18px,3vw,34px);background:#fcf2e8;border-radius:6px;box-shadow:0 0 0 2px #e9cf8f,0 0 0 6px #a07a35,0 14px 30px #000a;text-align:center;color:#2e2a47;position:relative}
+.nk-head::before{content:"";position:absolute;left:50%;top:-12px;width:64px;height:20px;transform:translateX(-50%) rotate(-2deg);background:#f7a8bdd9;border-radius:2px}
+.nk-eye{margin:0 0 8px;font:600 12.5px/1 "Poppins",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a3fb8}
+.nk-head h2{margin:0;font:500 clamp(28px,4.6vw,46px)/1.08 "Alegreya SC",Georgia,serif;color:#061832}
+.nk-small{margin:10px 0 0;font:italic 400 14.5px/1.4 "Poppins",sans-serif;color:#5a5170}
+.nk-tip{margin:12px 0 0;font:600 15px/1.3 "Poppins",sans-serif;color:#8a3fb8}
+.nk-sh{margin-top:clamp(26px,4vw,40px)}
+.nk-row{display:flex;align-items:flex-end;gap:clamp(16px,2.2vw,30px);overflow-x:auto;padding:14px max(4vw,16px) 0;max-width:1320px;margin:0 auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(4vw,16px);scrollbar-width:none}
+.nk-row::-webkit-scrollbar{display:none}
+.nk-cv{flex:none;display:block;height:clamp(118px,11.4vw,152px);scroll-snap-align:start;border-radius:2px 3px 3px 2px;box-shadow:2px 0 0 #f4ead6,3px 0 0 #a89a83,5px 0 0 #f4ead6,6px 0 0 #a89a83,-6px 8px 14px -4px #000c,12px 2px 18px -6px #0009;transition:transform .2s;margin-right:6px}
+.nk-cv img{display:block;height:100%;width:auto;border-radius:2px 3px 3px 2px}
+.nk-cv:hover,.nk-cv:focus-visible{transform:translateY(-8px)}
+.nk-sh .plank{margin-bottom:4px}
+.nk-end{max-width:640px;margin:clamp(28px,4vw,44px) auto 50px;padding:0 18px;text-align:center;color:#f3e6cf;font:400 15px/1.55 "Poppins",sans-serif}
+.nk-end a{color:#ffd98a}
+button.nm-row,button.bs-nrow{border:0;width:100%;text-align:left;font:inherit;cursor:pointer}
+</style>
+<div class="room nookroom" id="room-nook" role="dialog" aria-modal="true" aria-label="The Book Nook"><div class="roombar"><button type="button" class="roomclose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the shelf</button><span>The Book Nook</span></div>
+  <div class="nk-head"><p class="nk-eye">The Book Nook</p><h2>Starlight Library Favorite <span style="white-space:nowrap">Read-Alouds</span></h2><p class="nk-small">Book lists thoughtfully curated by reading specialist Larissa Juliano</p><p class="nk-tip">Tap a cover to meet the author.</p></div>
+  <div id="nk-shelves"></div>
+  <p class="nk-end">Every Starlight Library reader is written by Larissa. The Book Nook is where she shares the books by other authors she loves to read aloud. Find them at your library or local bookshop.</p>
+</div>
+<script>
+/* The Book Nook shelves. To change a shelf, edit this list: t = title, a = author, img = real cover,
+   url = the author's own website (or the official book page when there is none). Add a new shelf by copying one { name, books } block. */
+(() => {
+  const NOOK = [
+    { name: 'The Classics', books: [
+      { t: 'The Snowy Day', a: 'Ezra Jack Keats', img: 'blob/942159291ca653563eca6897a5d9d230.jpg', url: 'https://www.ezra-jack-keats.org' },
+      { t: 'The Very Hungry Caterpillar', a: 'Eric Carle', img: 'blob/371f337f81dbfd808e79289d2e6be699.jpg', url: 'https://eric-carle.com' },
+      { t: 'Corduroy', a: 'Don Freeman', img: 'blob/518078efb27e8bc03023776f44436b17.jpg', url: 'https://corduroybook.com' },
+      { t: 'Where the Wild Things Are', a: 'Maurice Sendak', img: 'blob/35362796ca8c85ae77f83b51e517d3df.jpg', url: 'https://www.sendakfoundation.org' },
+      { t: 'The Tale of Peter Rabbit', a: 'Beatrix Potter', img: 'blob/c76f20b518e15bd6c866c4203a6bc3da.jpg', url: 'https://www.peterrabbit.com' },
+      { t: 'Owl Moon', a: 'Jane Yolen', img: 'blob/f5142c1861f8616a3a64b7e0284cbf33.jpg', url: 'https://www.janeyolen.com' } ] },
+    { name: 'Silly Stories', books: [
+      { t: "Don't Let the Pigeon Drive the Bus!", a: 'Mo Willems', img: 'blob/de5d071b7ee63883945c89a3fb1054da.jpg', url: 'https://www.pigeonpresents.com' },
+      { t: 'Click, Clack, Moo: Cows That Type', a: 'Doreen Cronin', img: 'blob/1932fc55519d218d66a9e589e6bba65e.jpg', url: 'https://www.doreencronin.com' },
+      { t: 'The Day the Crayons Quit', a: 'Drew Daywalt', img: 'blob/c91f4785df86afc76a9eb84532acdc42.jpg', url: 'https://www.drewdaywalt.com' },
+      { t: 'Interrupting Chicken', a: 'David Ezra Stein', img: 'blob/c8d4ffe50a20140204832633c084e601.jpg', url: 'https://www.davidezrastein.com' },
+      { t: "We Don't Eat Our Classmates", a: 'Ryan T. Higgins', img: 'blob/e36a6ac08082abc1755657c9cbfb8d15.jpg', url: 'https://www.ryanthiggins.com' },
+      { t: 'The Book with No Pictures', a: 'B. J. Novak', img: 'blob/9917dc94f62a5d7a56e05eb1008914b0.jpg', url: 'https://www.penguinrandomhouse.com/books/316868/the-book-with-no-pictures-by-b-j-novak/' } ] }
+  ];
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const box = document.getElementById('nk-shelves'); if (!box) return;
+  box.innerHTML = NOOK.map(sh => `<section class="nk-sh" aria-label="${esc(sh.name)}"><div class="nk-row">` + sh.books.map(b =>
+    `<a class="nk-cv" href="${esc(b.url)}" target="_blank" rel="noopener" aria-label="${esc(b.t)} by ${esc(b.a)}. Opens the author's website."><img src="${esc(b.img)}" alt="${esc(b.t)} by ${esc(b.a)}" loading="lazy" decoding="async"></a>`).join('')
+    + `</div><div class="plank"><span class="plate"><span>${esc(sh.name)}</span></span></div></section>`).join('');
+})();
+</script>
 <div class="room abtroom" id="room-larissa" role="dialog" aria-modal="true" aria-label="About Larissa Juliano"><div class="roombar"><button type="button" class="roomclose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the shelf</button><span>About Larissa Juliano</span></div>
   <div class="abt"><div class="sl-doodle sl-d-top" style="right:-6px;top:6px;width:110px"><svg aria-hidden="true" focusable="false" viewBox="0 0 120 110"><g filter="url(#slWob)"><path filter="url(#slCray)" d="M70 14c-26 4-42 28-36 52s30 38 54 30c-30 0-48-26-42-52 3-12 12-24 24-30z" fill="#f6c453" transform="translate(3 3)"/><path d="M70 14c-26 4-42 28-36 52s30 38 54 30c-30 0-48-26-42-52 3-12 12-24 24-30z" fill="none" stroke="#2e2a47" stroke-width="3" stroke-linejoin="round"/><path filter="url(#slCray)" d="M98 20l4 10 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="#b197fc"/><path d="M96 18l4 10 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="none" stroke="#2e2a47" stroke-width="2.6" stroke-linejoin="round"/><path d="M20 30l2 6 6 1-5 4 2 6-5-4-5 4 2-6-5-4 6-1z" fill="none" stroke="#2e2a47" stroke-width="2.2" stroke-linejoin="round"/></g></svg></div><div class="sl-doodle " style="left:-130px;top:820px;width:130px"><svg aria-hidden="true" focusable="false" viewBox="0 0 140 60"><g filter="url(#slWob)"><path filter="url(#slCray)" d="M22 22h80l18 10-18 10H22z" fill="#ffd36b" transform="translate(2 2)"/><path d="M22 22h80l18 10-18 10H22z" fill="none" stroke="#2e2a47" stroke-width="3" stroke-linejoin="round"/><path d="M102 22v20M10 22h12v20H10z" fill="none" stroke="#2e2a47" stroke-width="3"/><path filter="url(#slCray)" d="M10 22h12v20H10z" fill="#f7a8bd"/><path d="M114 29l6 3-6 3" fill="#2e2a47"/></g></svg></div><div class="sl-doodle " style="right:-120px;top:560px;width:118px"><svg aria-hidden="true" focusable="false" viewBox="0 0 130 100"><g filter="url(#slWob)"><rect filter="url(#slCray)" x="18" y="66" width="96" height="18" rx="3" fill="#f7a8bd" transform="translate(3 2)"/><rect x="18" y="66" width="96" height="18" rx="3" fill="none" stroke="#2e2a47" stroke-width="3"/><rect filter="url(#slCray)" x="26" y="46" width="84" height="18" rx="3" fill="#8fc3f2" transform="translate(-2 2)"/><rect x="26" y="46" width="84" height="18" rx="3" fill="none" stroke="#2e2a47" stroke-width="3" transform="rotate(-3 68 55)"/><rect filter="url(#slCray)" x="30" y="26" width="72" height="18" rx="3" fill="#9fd8b4" transform="translate(2 1)"/><rect x="30" y="26" width="72" height="18" rx="3" fill="none" stroke="#2e2a47" stroke-width="3" transform="rotate(2 66 35)"/><path d="M36 75h20M38 55h18M40 35h14" stroke="#2e2a47" stroke-width="2.2" stroke-linecap="round"/><path d="M84 22c4-10 10-14 18-12" fill="none" stroke="#2e2a47" stroke-width="2.4" stroke-linecap="round"/></g></svg></div>
     <div class="me">
@@ -3713,7 +3768,7 @@ html:not(.draft) #room-collab .friends{display:none}
     <div class="card"><h3>On the page</h3><p>I am a huge reader, and I love every single thing about children's books and literature. I write a monthly column for Story Monsters Ink and a weekly literacy column full of classroom ideas and best practices, and I love visiting schools to share my books. Starlight Library brings my classroom and my stories together in one cozy place.</p><a class="btn" href="https://larissajuliano.com/articles-and-publications/" target="_blank" rel="noopener">Read my columns</a></div>
     <div class="card"><img class="abt-ph" src="me/carmella.jpg" alt="Larissa cuddling Carmella, her curly family dog" style="object-position:50% 40%"><h3>Fun facts</h3><ul class="ff-list"><li>Our house is busy with school, family time, cheerleading and baseball.</li><li>My happy place is lighting candles, listening to Christian music and cleaning my kitchen with the windows open.</li><li>Carmella is our family dog. She goes to my husband's office and acts like a therapy dog for patients.</li></ul></div>
     <div class="card ltr"><button type="button" class="ltr-th" aria-label="Open the Meet Mrs. Juliano letter"><img src="files/meet-mrs-juliano-sm.jpg" alt="" loading="lazy"></button><div><p class="eye">For families</p><h3>Meet Mrs. Juliano</h3><p>Here is the letter I send home to families so they can get to know me. Take a peek!</p><button type="button" class="btn ltr-open">Open the letter</button></div></div>
-    <section class="lbooks" id="larissa-books" aria-labelledby="lb-h"><div class="lb-top"><h3 id="lb-h">Books by Larissa</h3><a class="lb-shop" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Visit the shop</a></div><p class="lb-sub">Picture books, board books and activity books for little readers. Tap a book to visit the shop.</p><div class="lb-row"><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#6b5aa6"><span class="lb-t">Gracie Lou</span><img src="gracie-star.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#2f5d7a"><span class="lb-t">Gracie Lou Tries Something New</span><img src="gracie-cloud-sm.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#3f6f9a"><span class="lb-t">Gracie Lou and Brother Too</span><img src="gracie-star.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#c95a6a"><span class="lb-t">Puppy&#39;s Rainy Day</span><img src="stickers/puppy.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#d9a441"><span class="lb-t">Bobby Birthday</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#2f4a6b"><span class="lb-t">Captain Billy Finds a Friend</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#5f8f63"><span class="lb-t">Easter with Nana</span><img src="stickers/nana.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#b5674a"><span class="lb-t">Nana&#39;s Christmas</span><img src="stickers/nana.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#8a3fb8"><span class="lb-t">How to Build an Elf Trap</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#4f8a5b"><span class="lb-t">How to Build a Leprechaun Trap</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a></div></section>
+    <section class="lbooks" id="larissa-books" aria-labelledby="lb-h"><div class="lb-top"><h3 id="lb-h">Books by Larissa</h3><a class="lb-shop" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Visit the shop</a></div><p class="lb-sub">Picture books, board books and activity books for little readers. Tap a book to visit the shop.</p><div class="lb-row"><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#6b5aa6"><span class="lb-t">Gracie Lou</span><img src="gracie-star.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#2f5d7a"><span class="lb-t">Gracie Lou Tries Something New</span><img src="gracie-cloud-sm.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#3f6f9a"><span class="lb-t">Gracie Lou and Brother Too</span><img src="gracie-star.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#c95a6a"><span class="lb-t">Puppy&#39;s Rainy Day</span><img src="stickers/puppy.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#d9a441"><span class="lb-t">Bobby Birthday</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#2f4a6b"><span class="lb-t">Captain Billy Finds a Friend</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#5f8f63"><span class="lb-t">Easter with Nana</span><img src="stickers/nana.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://www.larissajuliano.com" target="_blank" rel="noopener" style="--c:#b5674a"><span class="lb-t">Nana&#39;s Christmas</span><img src="stickers/nana.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://www.larissajuliano.com" target="_blank" rel="noopener" style="--c:#8a3fb8"><span class="lb-t">How to Build an Elf Trap</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#4f8a5b"><span class="lb-t">How to Build a Leprechaun Trap</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a></div></section>
     <a class="btn" href="https://larissajuliano.com" target="_blank" rel="noopener">Visit larissajuliano.com</a>
   </div>
 </div>
@@ -4879,11 +4934,13 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
 
   /* Book Nook News: paste each newsletter's public link between the quotes */
   const NEWS = [
-    { t: 'Book Nook', d: 'Seasonal book lists, favorite picture books and cozy reading ideas', url: '', c: '#8a6ad8' },
+    { t: 'Book Nook', d: 'My favorite read alouds by authors I love, on cozy themed shelves', url: '', room: 'nook', c: '#8a6ad8' },
     { t: 'Loving Literacy', d: 'Simple literacy tips for home and the classroom', url: '', c: '#e88aa8' }
   ];
   const paper = c => `<svg viewBox="0 0 44 52" aria-hidden="true"><rect x="3" y="3" width="38" height="46" rx="3" fill="#fff8e6" stroke="#e4d6c4" stroke-width="1.5"/><rect x="3" y="3" width="38" height="10" rx="3" fill="${c}"/><path d="M9 21h26M9 27h26M9 33h20M9 39h24" stroke="#c9b8a6" stroke-width="2" stroke-linecap="round"/></svg>`;
-  $('bs-nlist').innerHTML = NEWS.map(n => n.url
+  $('bs-nlist').innerHTML = NEWS.map(n => n.room
+    ? `<button type="button" class="bs-nrow" data-room="${esc(n.room)}">${paper(n.c)}<span><b>${esc(n.t)}</b><small>${esc(n.d)}</small></span><em>Open &#8250;</em></button>`
+    : n.url
     ? `<a class="bs-nrow" href="${esc(n.url)}" target="_blank" rel="noopener">${paper(n.c)}<span><b>${esc(n.t)}</b><small>${esc(n.d)}</small></span><em>Read &#8250;</em></a>`
     : `<div class="bs-nrow">${paper(n.c)}<span><b>${esc(n.t)}</b><small>${esc(n.d)}</small></span><em class="soon">Coming soon</em></div>`).join('');
   const ncard = $('bs-newscard');
@@ -4905,7 +4962,7 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
       { t: 'The Not So Silent Night', a: 'Rhonda Gowler Greene', c: '#6b5aa6', art: 'notes', img: 'blob/1a4876ff886d9abb35e7bcb15829ea14.jpg', url: 'https://www.rhondagowlergreene.com' },
       { t: 'Tiny T. Rex and the Littlest Star', a: 'Jonathan Stutzman', c: '#5f8f63', art: 'dino', img: 'blob/30de051364222ee13b1a18393658b405.jpg', url: 'https://www.jonathanstutzman.com' },
       { t: 'Merry Christmas, Sleepy Sheepy!', a: 'Lucy Ruth Cummins', c: '#c95a6a', art: 'lamb', img: 'blob/ede07caf70a88ccb37c2f381dfee91c3.jpg', url: 'https://lucyruthcummins.squarespace.com' },
-      { t: 'Christmas at Nana’s House', a: 'Larissa Juliano', c: '#b33a3a', art: 'gift', img: 'blob/ce8534a4775afaaa015602bb1f24d817.jpg', url: 'https://larissajuliano.com' },
+      { t: 'Christmas at Nana’s House', a: 'Larissa Juliano', c: '#b33a3a', art: 'gift', img: 'blob/ce8534a4775afaaa015602bb1f24d817.jpg', url: 'https://www.larissajuliano.com' },
       { t: 'The Gift of Words', a: 'Peter H. Reynolds', c: '#d9a441', art: 'gift', img: 'blob/0eb30428669e628bb5caf8e448d85c4f.jpg', url: 'https://peterhreynolds.com' }
     ],
     tools: [
@@ -5137,12 +5194,14 @@ a.bs-nrow:hover{box-shadow:inset 0 0 0 2px #b197fc}
       m += knot((cx(4) + cx(5)) / 2, 196) + knot((cx(5) + cx(6)) / 2, 196) + knot((cx(4) + cx(6)) / 2, 210);
       s += m; }
     // ABC bunting
-    s += `<path d="M40 24 Q650 92 1260 24" stroke="#6b4a2a" stroke-width="3" fill="none"/><g class="bi-bunt">`;
+    s += `<path d="M18 12 Q650 64 1282 12" stroke="#6b4a2a" stroke-width="3" fill="none"/><g class="bi-bunt">`;
     for (let i = 0; i < 26; i++) {
-      const t = (i + .5) / 26, x = 40 + t * 1220, y = (1 - t) * (1 - t) * 24 + 2 * (1 - t) * t * 92 + t * t * 24, c = ['#f7a8bd', '#ffd36b', '#9fd8b4', '#8fc3f2', '#b197fc'][i % 5];
-      s += `<g class="bi-flag" data-i="${i}" style="--i:${i}" role="button" tabindex="0" aria-label="Letter ${AZ[i]}. Tap for the ${AZ[i]} card."><circle class="gl" cx="${x.toFixed(1)}" cy="${(y + 24).toFixed(1)}" r="30" fill="#fff6c8"/><path class="fg" d="M${(x - 22).toFixed(1)} ${y.toFixed(1)}L${(x + 22).toFixed(1)} ${y.toFixed(1)}L${x.toFixed(1)} ${(y + 58).toFixed(1)}Z" fill="${c}" stroke="#e6d2b2" stroke-width="1.5"/><text x="${x.toFixed(1)}" y="${(y + 27).toFixed(1)}" text-anchor="middle" font-family="Andika, Poppins, sans-serif" font-weight="700" font-size="24" fill="#4b2a6b">${AZ[i]}</text></g>`;
+      const t = (i + .5) / 26, x = 18 + t * 1264, y = (1 - t) * (1 - t) * 12 + 2 * (1 - t) * t * 64 + t * t * 12, c = ['#f7a8bd', '#ffd36b', '#9fd8b4', '#8fc3f2', '#b197fc'][i % 5];
+      s += `<g class="bi-flag" data-i="${i}" style="--i:${i}" role="button" tabindex="0" aria-label="Letter ${AZ[i]}. Tap for the ${AZ[i]} card."><circle class="gl" cx="${x.toFixed(1)}" cy="${(y + 32).toFixed(1)}" r="40" fill="#fff6c8"/><path class="fg" d="M${(x - 24).toFixed(1)} ${y.toFixed(1)}L${(x + 24).toFixed(1)} ${y.toFixed(1)}L${x.toFixed(1)} ${(y + 84).toFixed(1)}Z" fill="${c}" stroke="#e6d2b2" stroke-width="1.5"/><text x="${x.toFixed(1)}" y="${(y + 37).toFixed(1)}" text-anchor="middle" font-family="Andika, Poppins, sans-serif" font-weight="700" font-size="33" fill="#4b2a6b">${AZ[i]}</text></g>`;
     }
     s += `</g>`;
+    // a little paper note taped to the wall, pointing up at the letter flags
+    s += `<g class="bi-note" aria-hidden="true" style="pointer-events:none" transform="rotate(-3 545 161)"><rect x="465" y="137" width="166" height="54" rx="4" fill="#3b2412" opacity=".12"/><rect x="461" y="133" width="166" height="54" rx="4" fill="#fffdf4" stroke="#e8dcc0" stroke-width="1.5"/><rect x="525" y="125" width="40" height="15" rx="1.5" fill="#f7a8bd" opacity=".88" transform="rotate(5 545 132)"/><text x="544" y="169" text-anchor="middle" font-family="Andika, Poppins, sans-serif" font-weight="700" font-size="25" fill="#5b2a86">Tap a letter!</text><path d="M635 158Q652 150 648 128" stroke="#5b2a86" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M640 134L648 124L656 133" stroke="#5b2a86" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
     s += `<ellipse cx="271" cy="442" rx="124" ry="8" fill="#3b2412" opacity=".24"/>`;
     // bookcase
     s += `<rect x="160" y="110" width="222" height="330" rx="6" fill="#8a5a36"/><rect x="172" y="122" width="198" height="306" fill="#6e4528"/>`;
@@ -5932,6 +5991,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
 (() => {
   /* New in the library. Newest first. Each one opens a printable (href), a room (room) or a thumbprint creature (thumb). */
   const NEW = [
+    { t: 'The Book Nook is open', d: 'My favorite read alouds by authors I love, shelf by shelf. Tap a cover to meet the author.', img: 'blob/f5142c1861f8616a3a64b7e0284cbf33.jpg', room: 'nook', go: 'Step inside' },
     { t: 'Why I made Starlight Library', d: 'My reading story and the mission behind these shelves.', img: 'me/larissa-kids.jpg', room: 'about', go: 'Read it' },
     { t: 'Three new Ocean Animals readers', d: 'Whales, Seahorses and Sea Stars just swam onto the Ocean Animals shelf, each with a few of Pup\'s facts.', img: 'blob/33f6e99f75be81d57a0b4528c7565789.jpg', book: 'whales', go: 'Read Whales' },
     { t: 'Word Cards with real photos', d: 'Cut out cards for all 40 Words of the Week, plus seasonal and themed sets. Free for classrooms.', img: 'print/thumbs/word-of-the-week-cards.jpg', tool: 'vocab', go: 'Take a look' },
@@ -5953,6 +6013,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
   let shelves = ''; if (cover) for (let r = 0; r < B.books.length; r += per) shelves += `<div class="bm-shelf"><div class="bm-row">${B.books.slice(r, r + per).map((b, j) => cover(b, r + j)).join('')}</div></div>`;
   const paper = c => `<svg viewBox="0 0 30 36" aria-hidden="true"><rect x="2" y="2" width="26" height="32" rx="3" fill="#fff" stroke="#e4d6c4" stroke-width="1.5"/><rect x="2" y="2" width="26" height="8" rx="3" fill="${c}"/><path d="M7 15h16M7 20h16M7 25h11" stroke="#c9b8a6" stroke-width="1.6" stroke-linecap="round"/></svg>`;
   const news = NEWS.map((n, i) => { const c = ['#ffa200', '#28bde8', '#c8c51f'][i % 3];
+    if (n.room) return `<button type="button" class="nm-row" data-nroom="${esc(n.room)}">${paper(c)}<span><b>${esc(n.t)}</b><small>${esc(n.d)}</small></span><em>Open &#8250;</em></button>`;
     return n.url ? `<a class="nm-row" href="${esc(n.url)}" target="_blank" rel="noopener">${paper(c)}<span><b>${esc(n.t)}</b><small>${esc(n.d)}</small></span><em>Read &#8250;</em></a>`
       : `<div class="nm-row">${paper(c)}<span><b>${esc(n.t)}</b><small>${esc(n.d)}</small></span><em class="soon">Coming soon</em></div>`; }).join('');
   const box = document.createElement('div');
@@ -5978,6 +6039,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
   box.querySelector('.nm-x').addEventListener('click', () => close(true));
   scrim.addEventListener('click', () => close(true));
   box.querySelector('.nm-all').addEventListener('click', () => { close(false); if (window.storyShelfRoom) window.storyShelfRoom('print'); });
+  box.querySelectorAll('[data-nroom]').forEach(b => b.addEventListener('click', () => { close(false); if (window.storyShelfRoom) window.storyShelfRoom(b.dataset.nroom); }));
   box.querySelectorAll('[data-new]').forEach(b => b.addEventListener('click', () => { const n = NEW[+b.dataset.new]; close(false);
     if (n.book && window.shelfOpen) window.shelfOpen(n.book); else if (n.tool && window.slTools) window.slTools(n.tool); else if (n.thumb && window.storyShelfThumb) window.storyShelfThumb(n.thumb); else if (n.room && window.storyShelfRoom) window.storyShelfRoom(n.room); }));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('on')) { e.stopPropagation(); close(true); } }, true);
