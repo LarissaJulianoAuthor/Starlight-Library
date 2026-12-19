@@ -4024,7 +4024,7 @@ body{background:#04122a}
     </section>
     <section class="rt-pane" id="rt-cards" role="tabpanel" aria-labelledby="rtt-cards" hidden>
       <div class="rt-head"><h2>Pup's Letter Cards</h2><p>Tap a card. Say the letter, the keyword and the letter with Pup.</p></div>
-      <div class="lc-acts"><button type="button" class="rt-btn big" data-warmup><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Start the warm up</button><a class="rt-btn star" href="print/pup-letter-cards.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Print the cards</a><a class="rt-btn star" href="print/pup-abc-writing-helper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Print the ABC writing helper</a></div>
+      <div class="lc-acts"><button type="button" class="rt-btn big" data-warmup><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Start the warm up</button><a class="rt-btn star" href="print/pup-letter-cards.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Print the cards</a><a class="rt-btn star" href="print/pup-abc-writing-helper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Print the ABC writing helper</a><a class="rt-btn star" href="print/pup-letter-keyword-sound.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Print the keyword chart</a></div>
       <div class="lc-grid" id="lc-grid"></div>
       <p class="rt-tip"><b>For grown ups:</b> Put the warm up on your board before phonics time. Pup shows each card and says the letter, the keyword and the letter, and the class says it right along with her. Vowels have a pink border and consonants have an orange border, just like the cards in many classrooms.</p>
     </section>
@@ -6064,6 +6064,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
 (() => {
   /* New in the library. Newest first. Each one opens a printable (href), a room (room) or a thumbprint creature (thumb). */
   const NEW = [
+    { t: "Pup's Letter, Keyword, Sound chart", d: "All 26 of Pup's letter cards on one page. Point, then say the letter, the keyword and the sound.", img: 'print/thumbs/pup-letter-keyword-sound.jpg', href: 'print/pup-letter-keyword-sound.pdf', go: 'Print it' },
     { t: 'Firefly Forest has its own room', d: "Paddy's books, his friends, Dani's golden door and Firefly Forest printables.", img: 'stickers/paddy.webp', room: 'firefly', go: 'Come on in' },
     { t: "Gracie Lou's Corner", d: 'Her stories, her art and every Gracie Lou printable, all in one cozy room.', img: 'gracie-star.webp', room: 'starlight', go: 'Come on in' },
     { t: 'Starlight Rooms doors', d: 'Hop from room to room. Find the little doors at the bottom of the library and inside every room.', img: 'stickers/pup.webp', scroll: 'starlight-rooms', go: 'Find the doors' },
@@ -6153,6 +6154,7 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
       ["Nana's Garden Maze", 'print/nana-garden-maze.pdf', 'print/thumbs/nana-garden-maze.jpg'],
       ["Grandpa's Toolbox", 'print/grandpa-toolbox.pdf', 'print/thumbs/grandpa-toolbox.jpg']] },
     { name: "Pup's ABCs", b: '#b8456c', items: [
+      ["Pup's Letter, Keyword, Sound", 'print/pup-letter-keyword-sound.pdf', 'print/thumbs/pup-letter-keyword-sound.jpg', 'New'],
       ["Pup's ABC Writing Helper", 'print/pup-abc-writing-helper.pdf', 'print/thumbs/pup-abc-writing-helper.jpg', 'New'],
       ["Pup's Letter Cards", 'print/pup-letter-cards.pdf', 'print/thumbs/pup-letter-cards.jpg']] },
     { name: 'Word Cards for the Classroom', b: '#6b4fc0', items: [
