@@ -153,7 +153,7 @@ window.STARLIGHT.forEach(s => { const x = SL_EXTRA[s.id] || {}; s.theme = s.them
   <div class="topshelf">
     <div class="ts-row">
       <span class="ts-books" aria-hidden="true"><i style="--h:34px;--w:11px;--c:#2f4a6b"></i><i style="--h:30px;--w:9px;--c:#6b5aa6"></i><i style="--h:36px;--w:12px;--c:#c95a6a"></i><i style="--h:28px;--w:8px;--c:#d9a441"></i><i style="--h:33px;--w:10px;--c:#2f5d7a"></i><i style="--h:31px;--w:11px;--c:#5f8f63"></i></span>
-      <nav class="ts-links" aria-label="Starlight Library"><a href="#larissa" data-room="larissa"><span>About Larissa</span></a><a href="#collab" data-room="collab"><span>Collaborations</span></a><a href="#nook" data-room="nook"><span>Book Nook</span></a><a href="#bookshop" data-room="shop"><span>Starlight Bookshop</span></a></nav>
+      <nav class="ts-links" aria-label="Starlight Library"><a href="#larissa" data-room="larissa"><span>About Larissa</span></a><a href="#collab" data-room="collab" hidden><span>Collaborations</span></a><a href="#nook" data-room="nook"><span>Book Nook</span></a><a href="#bookshop" data-room="shop"><span>Starlight Bookshop</span></a></nav>
       <span class="ts-books ts-r" aria-hidden="true"><i style="--h:31px;--w:11px;--c:#5f8f63"></i><i style="--h:33px;--w:10px;--c:#2f5d7a"></i><i style="--h:28px;--w:8px;--c:#d9a441"></i><i style="--h:36px;--w:12px;--c:#c95a6a"></i><i style="--h:30px;--w:9px;--c:#6b5aa6"></i><i style="--h:34px;--w:11px;--c:#2f4a6b"></i></span>
     </div>
     <div class="ts-plank"></div>
@@ -1572,7 +1572,7 @@ footer{background:linear-gradient(#0000004d,#0000004d),var(--edge) center/1400px
 </div>
 <footer>
   <span class="fbrand"><img class="fseal" src="starlight-sticker.webp" alt="" width="54" height="54"><span class="flogo">Starlight Library by Larissa Juliano</span></span>
-  <nav class="flinks" aria-label="More from Starlight Library"><a href="#starlight" data-room="starlight">Starlight Stories and Poems</a><a href="#nook" data-room="nook">The Book Nook</a><a href="#about" data-room="about">About Starlight Library</a><a href="#larissa" data-room="larissa">About Larissa Juliano</a><a href="#grownups" data-room="grownups">Teachers and Families</a><a href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Larissa’s Books</a></nav>
+  <nav class="flinks" aria-label="More from Starlight Library"><a href="#starlight" data-room="starlight">Starlight Stories and Poems</a><a href="#nook" data-room="nook">The Book Nook</a><a href="#about" data-room="about">About Starlight Library</a><a href="#larissa" data-room="larissa">About Larissa Juliano</a><a href="#grownups" data-room="grownups">Teachers and Families</a><a href="#privacy" data-room="privacy">Privacy</a><a href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Larissa’s Books</a></nav>
   <span class="figs" style="display:inline-flex;gap:16px;align-items:center"><a href="https://www.instagram.com/readbystarlight1/" target="_blank" rel="noopener" style="display:inline-flex;gap:6px;align-items:center"><span style="display:inline-flex;width:16px;height:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></span>@readbystarlight1</a><a href="https://www.instagram.com/larissajulianoauthor/" target="_blank" rel="noopener" style="display:inline-flex;gap:6px;align-items:center"><span style="display:inline-flex;width:16px;height:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></span>@larissajulianoauthor</a></span>
   <a href="https://larissajuliano.com">larissajuliano.com</a>
   <p class="fcopy" style="flex-basis:100%;margin:6px 0 0;font-size:13px;font-weight:400;line-height:1.5;color:#cdbfa6">&copy; 2026 Larissa Juliano. All rights reserved. Starlight Library&trade; and its original stories, books, printables and design are the work of Larissa Juliano. Illustrations and photos are used with permission or under license from their artists, and publisher printables and Book Nook covers belong to their publishers. Families and teachers are welcome to print and share the free printables for home and classroom use, but please do not copy, sell or repost the books or the site.</p>
@@ -2426,7 +2426,7 @@ html.roomopen .artrail,html:has(.rd:not([hidden])) .artrail{display:none}
 
 <script>
 (() => {
-  const ROOMS = { draw: 'room-draw', thumb: 'room-thumb', color: 'room-color', grownups: 'room-grownups', starlight: 'room-starlight', about: 'room-about', larissa: 'room-larissa', print: 'room-print', shop: 'room-shop', collab: 'room-collab', tools: 'room-tools', nook: 'room-nook', firefly: 'room-firefly' };
+  const ROOMS = { draw: 'room-draw', thumb: 'room-thumb', color: 'room-color', grownups: 'room-grownups', starlight: 'room-starlight', about: 'room-about', larissa: 'room-larissa', print: 'room-print', shop: 'room-shop', collab: 'room-collab', privacy: 'room-privacy', tools: 'room-tools', nook: 'room-nook', firefly: 'room-firefly' };
   let back = null, openEl = null, prev = null;
   function openRoom(name) {
     const el = document.getElementById(ROOMS[name]); if (!el) return;
@@ -3225,8 +3225,7 @@ html[data-season=winter] .hcharm svg{filter:drop-shadow(0 0 5px #b9a3e3aa) drop-
 }
 </script>
 <script>
-/* Starlight notes: words in Larissa's own voice.
-   An empty tip stays hidden on the public page; in draft view a yellow note marks the spot. */
+/* Starlight notes: words in Larissa's own voice. An empty tip simply does not show. */
 window.SL_NOTES = {
   apples: { letter: 'Aa', sound: 'short a', key: 'apple' },
   'birthday-fun': { letter: 'Bb', sound: '/b/', key: 'balloon' },
@@ -3266,13 +3265,6 @@ window.SL_WELCOME = '';
 </script>
 
 <style>
-/* Draft view: yellow notes mark where Larissa's own words go. Hidden on the public page. */
-.ph{display:none}
-html.draft .ph{display:block;margin:10px 0;padding:10px 14px;border:2px dashed #d9a400;border-radius:12px;background:#fff6d6;color:#5c4400;font:500 14px/1.45 "Poppins",sans-serif;text-align:left}
-html.draft .ph b{font-weight:700}
-.draftbar{display:none}
-html.draft .draftbar{display:block;position:fixed;left:12px;bottom:12px;z-index:80;max-width:300px;padding:10px 14px;border-radius:12px;background:#fff6d6;color:#5c4400;border:2px dashed #d9a400;font:500 13px/1.4 "Poppins",sans-serif;box-shadow:0 8px 20px -10px #000a}
-html.draft.roomopen .draftbar,html.draft:has(.rd:not([hidden])) .draftbar{display:none}
 .sltoast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:90;background:#061832;color:#fcf2e8;padding:10px 18px;border-radius:999px;font:500 14px "Poppins",sans-serif;box-shadow:0 8px 20px -8px #000c}
 
 /* Read along strip */
@@ -3336,31 +3328,18 @@ html.draft.roomopen .draftbar,html.draft:has(.rd:not([hidden])) .draftbar{displa
 .botw b{display:block;font:500 20px/1.15 "Alegreya SC",Georgia,serif}
 .botw:hover{transform:translateY(-2px)}
 .botw-note{max-width:44ch;margin:8px auto 0;color:#e2d3bb;font-size:15px}
-html.draft .hero .ph{max-width:46ch;margin:12px auto 0}
 </style>
-
-<div class="draftbar" role="status">Draft view. The yellow notes show where your own words go. Visitors never see them. Tap the footer title three times to leave draft view.</div>
 
 <script>
 (() => {
   const R = window.shelfReader, BOOKS = window.shelfBooks || [], openBook = window.shelfOpen;
   const rd = document.getElementById('rd'); if (!R || !rd) return;
   const esc = t => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const ph = (t) => `<div class="ph"><b>For Larissa:</b> ${t}</div>`;
   const NOTES = window.SL_NOTES || {}, SERIES = window.SL_SERIES || {};
-
-  /* ---------- Draft view ---------- */
-  const KEY = 'sl-draft';
-  const stored = () => { try { return localStorage.getItem(KEY) === '1'; } catch (e) { return false; } };
-  const setDraft = v => { document.documentElement.classList.toggle('draft', v); try { localStorage.setItem(KEY, v ? '1' : '0'); } catch (e) {} };
-  document.documentElement.classList.toggle('draft', /[?&]draft\b/.test(location.search) || stored());
-  const toast = t => { const d = document.createElement('div'); d.className = 'sltoast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2200); };
-  const logo = document.querySelector('footer .flogo');
-  if (logo) { let taps = 0, tm = null; logo.addEventListener('click', () => { taps++; clearTimeout(tm); tm = setTimeout(() => taps = 0, 1500); if (taps >= 3) { taps = 0; const on = !document.documentElement.classList.contains('draft'); setDraft(on); toast(on ? 'Draft view on' : 'Draft view off'); } }); }
 
   /* ---------- Welcome note in the grown ups room ---------- */
   const lead = [...document.querySelectorAll('#grownups p')].find(p => /Little books work best/.test(p.textContent));
-  if (lead) lead.insertAdjacentHTML('afterend', window.SL_WELCOME ? `<p class="welcome">${esc(window.SL_WELCOME)}</p>` : ph('Your welcome note for families and teachers goes here: who you are and why you made the Starlight Library.'));
+  if (lead && window.SL_WELCOME) lead.insertAdjacentHTML('afterend', `<p class="welcome">${esc(window.SL_WELCOME)}</p>`);
 
   /* ---------- Book helpers ---------- */
   const find = id => BOOKS.find(b => b.id === id);
@@ -3462,7 +3441,7 @@ html.draft .hero .ph{max-width:46ch;margin:12px auto 0}
     btn.setAttribute('aria-label', 'Book of the Week: ' + wb.title);
     btn.addEventListener('click', () => openBook && openBook(wb.id, btn));
     how.insertAdjacentElement('afterend', btn);
-    btn.insertAdjacentHTML('afterend', W.note ? `<p class="botw-note">${esc(W.note)}</p>` : ph('A line or two about why you picked this week\'s book (optional).'));
+    if (W.note) btn.insertAdjacentHTML('afterend', `<p class="botw-note">${esc(W.note)}</p>`);
   }
 })();
 </script>
@@ -3797,7 +3776,7 @@ html body .abtroom .abt .find li{position:relative;padding-left:38px;margin:0 0 
 html body .abtroom .abt .find li svg{position:absolute;left:0;top:2px;width:28px;height:28px}
 html body .abtroom .sl-doodle{position:absolute;pointer-events:none;z-index:1}
 html body .abtroom .sl-doodle svg{display:block;width:100%;height:auto}
-html:not(.draft) #room-collab .friends{display:none}
+#room-collab .friends[hidden],.ts-links a[hidden]{display:none!important}
 @media (max-width:1180px){html body .abtroom .sl-doodle:not(.sl-d-top){display:none}}
 @media (max-width:700px){html body .abtroom .sl-doodle.sl-d-top{width:62px!important;right:2px!important;top:2px!important}html body .abtroom .abt .abt-ph{float:none;display:block;width:calc(100% - 18px);margin:4px 0 16px 6px}html body .abtroom .abt .sig{font-size:32px}}
 @media (prefers-reduced-motion:reduce){html body .abtroom .abt .card,html body .abtroom .abt .pic,html body .abtroom .abt .abt-ph{transform:none}}
@@ -3818,9 +3797,19 @@ html:not(.draft) #room-collab .friends{display:none}
   <div class="abt">
     <p class="eye">Working together</p>
     <h2>Collaborations</h2>
-    <div class="ph"><b>For Larissa:</b> Send each friend's business name, logo, link and a line or two in your words, and these four cards fill in. Other sections you might want here: Books and Bagels, Literacy and Lasagna, school visits.</div>
-    <section class="friends" aria-labelledby="fr-h"><p class="eye">Women I lean on</p><h3 class="fr-h" id="fr-h">Friends of Starlight</h3><p class="fr-sub">Four women owned businesses run by my besties and lifelines.</p><div class="fr-grid" id="fr-grid"></div></section>
+    <section class="friends" aria-labelledby="fr-h" hidden><p class="eye">Women I lean on</p><h3 class="fr-h" id="fr-h">Friends of Starlight</h3><p class="fr-sub">Four women owned businesses run by my besties and lifelines.</p><div class="fr-grid" id="fr-grid"></div></section>
     <div class="card"><h3>Get in touch</h3><p>Reach Larissa at <a href="https://larissajuliano.com" target="_blank" rel="noopener">larissajuliano.com</a>.</p></div>
+  </div>
+</div>
+<div class="room abtroom" id="room-privacy" role="dialog" aria-modal="true" aria-label="Privacy"><div class="roombar"><button type="button" class="roomclose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the shelf</button><span>Privacy</span></div>
+  <div class="abt">
+    <p class="eye">For families and teachers</p>
+    <h2>Privacy</h2>
+    <p class="lead">Starlight Library is made for children, so I keep this part simple. You can read, listen, draw and print without telling me anything about yourself.</p>
+    <div class="card"><h3>What I collect</h3><p>Nothing. There is no sign up, no form to fill in and no outside ads. I do not track who visits. Names your child types and pictures they draw are not sent to me.</p></div>
+    <div class="card"><h3>What stays on your device</h3><p>When your child finishes a story, the site remembers the star they earned. That is saved in the browser on your own phone, tablet or computer. Clear your browser data and it is gone.</p></div>
+    <div class="card"><h3>Other companies that help</h3><p>GitHub hosts this site, and Google supplies the lettering and some of the printables. Like most websites, they may see basic visit details, such as an internet address. The read aloud voice comes from your device or browser, and some browsers use an online voice.</p><p style="margin-top:12px">Links to authors, shops and Instagram open other websites, and each one has its own privacy rules.</p></div>
+    <div class="card"><h3>Questions?</h3><p>Reach me at <a href="https://larissajuliano.com" target="_blank" rel="noopener">larissajuliano.com</a>.</p></div>
   </div>
 </div>
 <style id="nook-css">
@@ -3879,7 +3868,7 @@ button.nm-row,button.bs-nrow{border:0;width:100%;text-align:left;font:inherit;cu
 <div class="room abtroom" id="room-larissa" role="dialog" aria-modal="true" aria-label="About Larissa Juliano"><div class="roombar"><button type="button" class="roomclose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the shelf</button><span>About Larissa Juliano</span></div>
   <div class="abt"><div class="sl-doodle sl-d-top" style="right:-6px;top:6px;width:110px"><svg aria-hidden="true" focusable="false" viewBox="0 0 120 110"><g filter="url(#slWob)"><path filter="url(#slCray)" d="M70 14c-26 4-42 28-36 52s30 38 54 30c-30 0-48-26-42-52 3-12 12-24 24-30z" fill="#f6c453" transform="translate(3 3)"/><path d="M70 14c-26 4-42 28-36 52s30 38 54 30c-30 0-48-26-42-52 3-12 12-24 24-30z" fill="none" stroke="#2e2a47" stroke-width="3" stroke-linejoin="round"/><path filter="url(#slCray)" d="M98 20l4 10 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="#b197fc"/><path d="M96 18l4 10 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1z" fill="none" stroke="#2e2a47" stroke-width="2.6" stroke-linejoin="round"/><path d="M20 30l2 6 6 1-5 4 2 6-5-4-5 4 2-6-5-4 6-1z" fill="none" stroke="#2e2a47" stroke-width="2.2" stroke-linejoin="round"/></g></svg></div><div class="sl-doodle " style="left:-130px;top:820px;width:130px"><svg aria-hidden="true" focusable="false" viewBox="0 0 140 60"><g filter="url(#slWob)"><path filter="url(#slCray)" d="M22 22h80l18 10-18 10H22z" fill="#ffd36b" transform="translate(2 2)"/><path d="M22 22h80l18 10-18 10H22z" fill="none" stroke="#2e2a47" stroke-width="3" stroke-linejoin="round"/><path d="M102 22v20M10 22h12v20H10z" fill="none" stroke="#2e2a47" stroke-width="3"/><path filter="url(#slCray)" d="M10 22h12v20H10z" fill="#f7a8bd"/><path d="M114 29l6 3-6 3" fill="#2e2a47"/></g></svg></div><div class="sl-doodle " style="right:-120px;top:560px;width:118px"><svg aria-hidden="true" focusable="false" viewBox="0 0 130 100"><g filter="url(#slWob)"><rect filter="url(#slCray)" x="18" y="66" width="96" height="18" rx="3" fill="#f7a8bd" transform="translate(3 2)"/><rect x="18" y="66" width="96" height="18" rx="3" fill="none" stroke="#2e2a47" stroke-width="3"/><rect filter="url(#slCray)" x="26" y="46" width="84" height="18" rx="3" fill="#8fc3f2" transform="translate(-2 2)"/><rect x="26" y="46" width="84" height="18" rx="3" fill="none" stroke="#2e2a47" stroke-width="3" transform="rotate(-3 68 55)"/><rect filter="url(#slCray)" x="30" y="26" width="72" height="18" rx="3" fill="#9fd8b4" transform="translate(2 1)"/><rect x="30" y="26" width="72" height="18" rx="3" fill="none" stroke="#2e2a47" stroke-width="3" transform="rotate(2 66 35)"/><path d="M36 75h20M38 55h18M40 35h14" stroke="#2e2a47" stroke-width="2.2" stroke-linecap="round"/><path d="M84 22c4-10 10-14 18-12" fill="none" stroke="#2e2a47" stroke-width="2.4" stroke-linecap="round"/></g></svg></div>
     <div class="me">
-      <div class="pic wide"><img src="me/larissa-kids.jpg" alt="Larissa smiling in a selfie with four of her young readers" style="object-position:50% 45%"></div>
+      <div class="pic"><img src="me/larissa.jpg" alt="Larissa Juliano smiling"></div>
       <div>
         <p class="eye">Meet the author</p>
         <h2>About Larissa Juliano</h2>
@@ -3887,10 +3876,9 @@ button.nm-row,button.bs-nrow{border:0;width:100%;text-align:left;font:inherit;cu
       </div>
     </div>
     <div class="card"><img class="abt-ph" src="me/reading-group.jpg" alt="Larissa reading a picture book with a small group of students"><h3>In the classroom</h3><p>I have been teaching for 20 years, more than ten of them in kindergarten and first grade classrooms, and early childhood literacy is my passion! Today I work with kindergarten, first and second graders in small groups, and every lesson is personalized for each child. We warm up with choral reading poetry, practice explicit phonics, and dig into the book boxes I build for every student, full of decodable books and wonderful literature. Everything we do is woven from the strands of Scarborough's Reading Rope.</p><p class="mq">In our groups we like to say, &ldquo;The letters are your clues, let your brain blend them!&rdquo;</p></div>
-    <div class="card"><img class="abt-ph" src="blob/fda77393b86d7e10614c91f2af9b28fd.jpg" alt="Larissa reading with her students on the classroom rug" loading="lazy"><h3>A little background</h3><p>I graduated from Brighton High School in Monroe County and earned my bachelor's degree in Elementary Education from Buffalo State. I graduated summa cum laude from St. John Fisher with my master's degree in Literacy Acquisition and a minor in English Literature, and I am certified to teach birth through sixth grade. I never stop learning from other teaching experts&hellip; and especially from the kids! Building trust and confidence goes right alongside gentle, structured rigor and high expectations.</p></div>
-    <div class="card"><img class="abt-ph" src="blob/36838ab395e7ddb745ef84b73d6b471e.jpg" alt="Young readers exploring their new book bags on the rug" loading="lazy"><h3>On the page</h3><p>I am a huge reader, and I love every single thing about children's books and literature. I write a monthly column for Story Monsters Ink and a weekly literacy column full of classroom ideas and best practices, and I love visiting schools to share my books. Starlight Library brings my classroom and my stories together in one cozy place.</p><a class="btn" href="https://larissajuliano.com/articles-and-publications/" target="_blank" rel="noopener">Read my columns</a></div>
+    <div class="card"><h3>A little background</h3><p>I graduated from Brighton High School in Monroe County and earned my bachelor's degree in Elementary Education from Buffalo State. I graduated summa cum laude from St. John Fisher with my master's degree in Literacy Acquisition and a minor in English Literature, and I am certified to teach birth through sixth grade. I never stop learning from other teaching experts&hellip; and especially from the kids! Building trust and confidence goes right alongside gentle, structured rigor and high expectations.</p></div>
+    <div class="card"><h3>On the page</h3><p>I am a huge reader, and I love every single thing about children's books and literature. I write a monthly column for Story Monsters Ink and a weekly literacy column full of classroom ideas and best practices, and I love visiting schools to share my books. Starlight Library brings my classroom and my stories together in one cozy place.</p><a class="btn" href="https://larissajuliano.com/articles-and-publications/" target="_blank" rel="noopener">Read my columns</a></div>
     <div class="card"><img class="abt-ph" src="me/carmella.jpg" alt="Larissa cuddling Carmella, her curly family dog" style="object-position:50% 40%"><h3>Fun facts</h3><ul class="ff-list"><li>Our house is busy with school, family time, cheerleading and baseball.</li><li>My happy place is lighting candles, listening to Christian music and cleaning my kitchen with the windows open.</li><li>Carmella is our family dog. She goes to my husband's office and acts like a therapy dog for patients.</li></ul></div>
-    <div class="card ltr"><button type="button" class="ltr-th" aria-label="Open the Meet Mrs. Juliano letter"><img src="files/meet-mrs-juliano-sm.jpg" alt="" loading="lazy"></button><div><p class="eye">For families</p><h3>Meet Mrs. Juliano</h3><p>Here is the letter I send home to families so they can get to know me. Take a peek!</p><button type="button" class="btn ltr-open">Open the letter</button></div></div>
     <section class="lbooks" id="larissa-books" aria-labelledby="lb-h"><div class="lb-top"><h3 id="lb-h">Books by Larissa</h3><a class="lb-shop" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener">Visit the shop</a></div><p class="lb-sub">Picture books, board books and activity books for little readers. Tap a book to visit the shop.</p><div class="lb-row"><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#6b5aa6"><span class="lb-t">Gracie Lou</span><img src="gracie-star.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#2f5d7a"><span class="lb-t">Gracie Lou Tries Something New</span><img src="gracie-cloud-sm.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#3f6f9a"><span class="lb-t">Gracie Lou and Brother Too</span><img src="gracie-star.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#c95a6a"><span class="lb-t">Puppy&#39;s Rainy Day</span><img src="stickers/puppy.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#d9a441"><span class="lb-t">Bobby Birthday</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#2f4a6b"><span class="lb-t">Captain Billy Finds a Friend</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#5f8f63"><span class="lb-t">Easter with Nana</span><img src="stickers/nana.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://www.larissajuliano.com" target="_blank" rel="noopener" style="--c:#b5674a"><span class="lb-t">Nana&#39;s Christmas</span><img src="stickers/nana.webp" alt="" loading="lazy"><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://www.larissajuliano.com" target="_blank" rel="noopener" style="--c:#8a3fb8"><span class="lb-t">How to Build an Elf Trap</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a><a class="lb-bk" href="https://larissajuliano.com/my-books/" target="_blank" rel="noopener" style="--c:#4f8a5b"><span class="lb-t">How to Build a Leprechaun Trap</span><span class="lb-st" aria-hidden="true"></span><span class="lb-a">Larissa Juliano</span></a></div></section>
     <a class="btn" href="https://larissajuliano.com" target="_blank" rel="noopener">Visit larissajuliano.com</a>
   </div>
@@ -3932,7 +3920,7 @@ body{background:#04122a}
 .toprow .botw img{width:42px;height:42px;border-radius:9px}
 .toprow .botw small{font-size:9.5px}
 .toprow .botw b{font-size:16.5px}
-.toprow+.how,.toprow+.botw-note+.how,.toprow+.ph+.how{margin-top:12px}
+.toprow+.how,.toprow+.botw-note+.how{margin-top:12px}
 .hero .spk.topspk{position:relative;flex:none;display:inline-flex;align-items:center;gap:10px;width:auto;height:auto;margin:0;padding:5px 15px 5px 5px;border:0;border-radius:14px;background:#fcf2e8;color:#061832;box-shadow:0 8px 20px -12px #000c;text-align:left;cursor:pointer;scroll-snap-align:none;transition:transform .2s}
 .hero .spk.topspk:hover{transform:translateY(-2px)}
 .topspk .tsp-ic{position:relative;display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:linear-gradient(#f1eaff,#dcd0ff);box-shadow:inset 0 2px 0 #fff,0 2px 4px #0003;transition:background .3s,box-shadow .3s}
@@ -6055,7 +6043,8 @@ html.roomopen .arttab,html.roomopen .artmini,html:has(.rd:not([hidden])) .arttab
 })();
 </script>
 <script>
-/* Friends of Starlight: fill in each friend below. logo can be a file name once uploaded. */
+/* Friends of Starlight: fill in each friend below. logo can be a file name once uploaded.
+   The Collaborations sign on the top shelf stays hidden until the first friend has a name. */
 (() => {
   const FRIENDS = [
     { name: '', owner: '', town: '', line: '', url: '', logo: '', c: '#c95a6a' },
@@ -6065,7 +6054,10 @@ html.roomopen .arttab,html.roomopen .artmini,html:has(.rd:not([hidden])) .arttab
   ];
   const g = document.getElementById('fr-grid'); if (!g) return;
   const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  g.innerHTML = FRIENDS.map((f, i) => `<div class="fr-card" style="--c:${f.c}"><div class="fr-logo">${f.logo ? `<img src="${esc(f.logo)}" alt="${esc(f.name)} logo">` : 'Logo'}</div><div class="fr-name">${esc(f.name || 'Business name ' + (i + 1))}</div><div class="fr-who">${esc([f.owner || 'Owner name', f.town || 'Town'].join(' \u00b7 '))}</div><p class="fr-line">${esc(f.line || 'One or two lines in your words about her and why you love what she does.')}</p>${f.url ? `<a class="fr-go" href="${esc(f.url)}" target="_blank" rel="noopener">Visit her shop &rsaquo;</a>` : '<span class="fr-go">Visit her shop &rsaquo;</span>'}</div>`).join('');
+  const ready = FRIENDS.filter(f => f.name); if (!ready.length) return;
+  g.closest('.friends').hidden = false;
+  document.querySelectorAll('.ts-links [data-room="collab"]').forEach(a => { a.hidden = false; });
+  g.innerHTML = ready.map(f => `<div class="fr-card" style="--c:${f.c}">${f.logo ? `<div class="fr-logo"><img src="${esc(f.logo)}" alt="${esc(f.name)} logo"></div>` : ''}<div class="fr-name">${esc(f.name)}</div><div class="fr-who">${esc([f.owner, f.town].filter(Boolean).join(' \u00b7 '))}</div><p class="fr-line">${esc(f.line)}</p>${f.url ? `<a class="fr-go" href="${esc(f.url)}" target="_blank" rel="noopener">Visit her shop &rsaquo;</a>` : ''}</div>`).join('');
 })();
 </script>
 <style id="news-css">
@@ -6153,14 +6145,14 @@ html.roomopen .newstab,html:has(.rd:not([hidden])) .newstab,html:has(.sv:not([hi
 (() => {
   /* New in the library. Newest first. Each one opens a printable (href), a room (room) or a thumbprint creature (thumb). */
   const NEW = [
-    { t: 'A peek inside my classroom', d: 'New photos from our reading groups, book bags and all, on the About Larissa page.', img: 'blob/fda77393b86d7e10614c91f2af9b28fd.jpg', room: 'larissa', go: 'Take a peek' },
+    { t: 'A peek inside my classroom', d: 'Pull up a chair at our reading table on the About Larissa page.', img: 'me/reading-group.jpg', room: 'larissa', go: 'Take a peek' },
     { t: 'Word cards by theme and season', d: 'Fourteen picture card packs: weather, farm, ocean, things that go, plus winter, spring, summer and fall. Tap to hear each word, or print one pack at a time.', img: 'blob/3a6006d351b4b1923026c167188dbacb.jpg', tool: 'vocab', go: 'Take a look' },
     { t: "Pup's Letter, Keyword, Sound chart", d: "All 26 of Pup's letter cards on one page. Point, then say the letter, the keyword and the sound.", img: 'print/thumbs/pup-letter-keyword-sound.jpg', href: 'print/pup-letter-keyword-sound.pdf', go: 'Print it' },
     { t: 'Firefly Forest has its own room', d: "Paddy's books, his friends, Dani's golden door and Firefly Forest printables.", img: 'stickers/paddy.webp', room: 'firefly', go: 'Come on in' },
     { t: "Gracie Lou's Corner", d: 'Her stories, her art and every Gracie Lou printable, all in one cozy room.', img: 'gracie-star.webp', room: 'starlight', go: 'Come on in' },
     { t: 'Starlight Rooms doors', d: 'Hop from room to room. Find the little doors at the bottom of the library and inside every room.', img: 'stickers/pup.webp', scroll: 'starlight-rooms', go: 'Find the doors' },
     { t: 'The Book Nook is open', d: 'My favorite read alouds by authors I love, shelf by shelf. Tap a cover to meet the author.', img: 'blob/f5142c1861f8616a3a64b7e0284cbf33.jpg', room: 'nook', go: 'Step inside' },
-    { t: 'Why I made Starlight Library', d: 'My reading story and the mission behind these shelves.', img: 'me/larissa-kids.jpg', room: 'about', go: 'Read it' },
+    { t: 'Why I made Starlight Library', d: 'My reading story and the mission behind these shelves.', img: 'me/larissa.jpg', room: 'about', go: 'Read it' },
     { t: 'Three new Ocean Animals readers', d: 'Whales, Seahorses and Sea Stars just swam onto the Ocean Animals shelf, each with a few of Pup\'s facts.', img: 'blob/33f6e99f75be81d57a0b4528c7565789.jpg', book: 'whales', go: 'Read Whales' },
     { t: 'Word Cards with real photos', d: 'Cut out cards for all 40 Words of the Week, plus seasonal and themed sets. Free for classrooms.', img: 'print/thumbs/word-of-the-week-cards.jpg', tool: 'vocab', go: 'Take a look' },
     { t: 'The big seasonal tree', d: 'Step into the bookshop and touch the twinkly lights for color and season words with little pictures.', img: 'data:image/jpeg;base64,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', room: 'shop', go: 'Visit the tree' },
@@ -6604,47 +6596,12 @@ a.cv.fftile{display:block}
   r.addEventListener('click', () => { r.querySelector('b').textContent = LINES[n++ % LINES.length]; r.classList.add('say'); clearTimeout(t); t = setTimeout(() => r.classList.remove('say'), 2400); });
 })();
 </script>
-<div class="ltrbox" id="ltrbox" hidden role="dialog" aria-modal="true" aria-label="Meet Mrs. Juliano letter">
-  <div class="ltrin"><img src="" data-src="files/meet-mrs-juliano.jpg" alt="The Meet Mrs. Juliano letter for families">
-    <div class="ltrbar"><a class="ltrdl" href="files/meet-mrs-juliano.pdf" download="Meet Mrs Juliano.pdf">Download the PDF</a><button type="button" class="ltrx">Close</button></div></div>
-</div>
 <style>
-/* About Larissa: wide selfie frame, fun facts, family letter card */
-.abt .pic.wide{width:clamp(230px,32vw,330px);aspect-ratio:4/3;border-radius:26px}
-html body .abtroom .abt .pic.wide{width:clamp(240px,30vw,340px);aspect-ratio:auto;border-radius:3px}
-html body .abtroom .abt .pic.wide img{aspect-ratio:4/3;object-fit:cover}
+/* About Larissa: fun facts list */
 .abt .ff-list{margin:0;padding-left:1.1em}
 .abt .ff-list li{margin:0 0 6px}
 .abt .ff-list li::marker{color:#8a3fb8}
-.abt .ltr{display:grid;grid-template-columns:clamp(120px,24%,180px) 1fr;gap:clamp(16px,3vw,30px);align-items:center}
-.ltr-th{display:block;padding:0;border:0;background:none;cursor:pointer;transform:rotate(-2.5deg);transition:transform .25s}
-.ltr-th:hover,.ltr-th:focus-visible{transform:rotate(0) scale(1.03)}
-.ltr-th img{display:block;width:100%;border-radius:8px;box-shadow:0 0 0 1px #e2d4f5,0 14px 24px -12px #2e2a47aa}
-.ltr-th:focus-visible,.ltr-open:focus-visible{outline:3px solid #8a3fb8;outline-offset:4px}
-.abt .ltr .btn{border:0;cursor:pointer}
-@media (max-width:560px){.abt .ltr{grid-template-columns:1fr;justify-items:center;text-align:center}.ltr-th{width:60%}}
-.ltrbox{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:14px;background:#061832e6}
-.ltrbox[hidden]{display:none}
-.ltrin{display:flex;flex-direction:column;align-items:center;gap:12px;max-height:100%}
-.ltrin img{display:block;max-width:min(94vw,760px);max-height:calc(100vh - 100px);width:auto;height:auto;border-radius:10px;background:#fff;box-shadow:0 24px 48px -16px #000d}
-.ltrbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.ltrbar a,.ltrbar button{min-height:46px;display:inline-flex;align-items:center;padding:0 20px;border:0;border-radius:999px;font:700 15px "Poppins",sans-serif;cursor:pointer;text-decoration:none}
-.ltrdl{background:#ffd98a;color:#2a1a10}
-.ltrx{background:#fbf7ff;color:#4e3d6b}
-</style>
-<script>
-(() => {
-  const box = document.getElementById('ltrbox'); if (!box) return;
-  const img = box.querySelector('img'); let from = null;
-  const show = e => { from = e.currentTarget; if (!img.src || img.src === location.href) img.src = img.dataset.src; box.hidden = false; document.documentElement.classList.add('lock'); box.querySelector('.ltrx').focus(); };
-  const shut = () => { box.hidden = true; document.documentElement.classList.remove('lock'); if (from) from.focus(); };
-  document.querySelectorAll('#room-larissa .ltr-th, #room-larissa .ltr-open').forEach(b => b.addEventListener('click', show));
-  box.querySelector('.ltrx').addEventListener('click', shut);
-  box.addEventListener('click', e => { if (e.target === box) shut(); });
-  window.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) { e.stopImmediatePropagation(); e.stopPropagation(); e.preventDefault(); shut(); } }, true);
-})();
-</script>
-<div class="lc-modal" id="lc-modal" hidden role="dialog" aria-modal="true" aria-label="Pup's letter card"><div class="lc-box"><button type="button" class="lc-x" id="lc-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button><img id="lc-img" alt="" draggable="false"><div class="lc-ctrl"><button type="button" class="rt-round" id="lc-prev" aria-label="Back one letter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="rt-ear" id="lc-say"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Hear it</button><button type="button" class="rt-round" id="lc-next" aria-label="Next letter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="lc-n" id="lc-n"></span></div></div>
+</style><div class="lc-modal" id="lc-modal" hidden role="dialog" aria-modal="true" aria-label="Pup's letter card"><div class="lc-box"><button type="button" class="lc-x" id="lc-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button><img id="lc-img" alt="" draggable="false"><div class="lc-ctrl"><button type="button" class="rt-round" id="lc-prev" aria-label="Back one letter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="rt-ear" id="lc-say"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Hear it</button><button type="button" class="rt-round" id="lc-next" aria-label="Next letter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><span class="lc-n" id="lc-n"></span></div></div>
 <div class="lc-warm" id="lc-warm" hidden role="dialog" aria-modal="true" aria-label="Letter card warm up"><div class="lw-top"><span class="lw-t">Pup's Letter Card Warm Up</span><span id="lw-count"></span><button type="button" class="rt-btn ghost" id="lw-x"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Close</button></div><img id="lw-img" alt=""><div class="lw-ctrl"><button type="button" class="rt-round" id="lw-prev" aria-label="Back one card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="rt-btn big" id="lw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>Play</button><button type="button" class="rt-round" id="lw-next" aria-label="Next card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="lw-bar"><i id="lw-fill"></i></div></div>
 <div id="rt-print"></div>
 <style id="reading-tools">
