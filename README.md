@@ -1,5 +1,3 @@
 # Starlight Library
 
-Starlight Library by Larissa Juliano. A cozy literacy hub for everyone.
-
-larissajuliano.com
+Starlight Library by Larissa Juliano has moved to https://readbystarlight.com
